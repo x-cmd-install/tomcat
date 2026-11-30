@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 8,286 · **Forks**: 5,599 · **Open issues**: 0 · **Contributors**: 172
+- **Stars**: 8,287 · **Forks**: 5,608 · **Open issues**: 0 · **Contributors**: 172
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 433 · **Open PRs**: 69 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 30641
+- **Releases**: 0 · **Merged PRs**: 433 · **Open PRs**: 70 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 30641
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 67 | 45 | 0 | 0 | 354 |
-| last60d | 2026-09-30 | 0 | 103 | 47 | 0 | 0 | 1301 |
-| 90d | 2026-08-31 | 0 | 109 | 49 | 0 | 0 | 1561 |
-| last180d | 2026-06-02 | 0 | 133 | 51 | 0 | 0 | 1991 |
-| 360d | 2025-12-04 | 0 | 181 | 60 | 0 | 0 | 2643 |
-| last720d | 2024-12-09 | 0 | 231 | 62 | 0 | 0 | 3742 |
+| 30d | 2026-10-31 | 0 | 66 | 46 | 0 | 0 | 354 |
+| last60d | 2026-10-01 | 0 | 103 | 48 | 0 | 0 | 1301 |
+| 90d | 2026-09-01 | 0 | 109 | 50 | 0 | 0 | 1561 |
+| last180d | 2026-06-03 | 0 | 132 | 52 | 0 | 0 | 1991 |
+| 360d | 2025-12-05 | 0 | 181 | 61 | 0 | 0 | 2643 |
+| last720d | 2024-12-10 | 0 | 231 | 63 | 0 | 0 | 3742 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for tomcat lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:49:29Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T09:22:39Z._
