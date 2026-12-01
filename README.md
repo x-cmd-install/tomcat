@@ -14,24 +14,24 @@ x install tomcat
 
 ## Code insight
 
-Total: **549,423** lines of code across **3663** files in the top 5 languages.
+Total: **550,707** lines of code across **3668** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 475,738 | 249,401 | 112,932 | 3299 |
-| Xml | 55,699 | 5,849 | 5,540 | 236 |
+| Java | 476,924 | 249,797 | 113,222 | 3304 |
+| Xml | 55,797 | 5,840 | 5,540 | 236 |
 | JavaScript | 4,444 | 686 | 437 | 18 |
 | Svg | 3,888 | 132 | 84 | 8 |
 | Html | 3,887 | 1,606 | 462 | 102 |
 
 ## OpenSSF Scorecard
 
-Overall score: **6.2 / 10**
+Overall score: **5.9 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (2/10) — Found 6/30 approved changesets -- score normalized to 2
 - **Packaging** (-1/10) — packaging workflow not detected
+- **Code-Review** (0/10) — Found 1/30 approved changesets -- score normalized to 0
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
 ## Source
@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 8,287 · **Forks**: 5,608 · **Open issues**: 0 · **Contributors**: 172
+- **Stars**: 8,288 · **Forks**: 5,610 · **Open issues**: 0 · **Contributors**: 173
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 433 · **Open PRs**: 70 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 30641
+- **Releases**: 0 · **Merged PRs**: 434 · **Open PRs**: 71 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 30662
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 66 | 46 | 0 | 0 | 354 |
-| last60d | 2026-10-01 | 0 | 103 | 48 | 0 | 0 | 1301 |
-| 90d | 2026-09-01 | 0 | 109 | 50 | 0 | 0 | 1561 |
-| last180d | 2026-06-03 | 0 | 132 | 52 | 0 | 0 | 1991 |
-| 360d | 2025-12-05 | 0 | 181 | 61 | 0 | 0 | 2643 |
-| last720d | 2024-12-10 | 0 | 231 | 63 | 0 | 0 | 3742 |
+| 30d | 2026-11-01 | 0 | 67 | 47 | 0 | 0 | 389 |
+| last60d | 2026-10-02 | 0 | 104 | 49 | 0 | 0 | 1336 |
+| 90d | 2026-09-02 | 0 | 110 | 50 | 0 | 0 | 1596 |
+| last180d | 2026-06-04 | 0 | 133 | 53 | 0 | 0 | 2026 |
+| 360d | 2025-12-06 | 0 | 182 | 62 | 0 | 0 | 2678 |
+| last720d | 2024-12-11 | 0 | 232 | 64 | 0 | 0 | 3762 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for tomcat lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:22:39Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T18:30:08Z._
