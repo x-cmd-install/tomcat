@@ -14,12 +14,12 @@ x install tomcat
 
 ## Code insight
 
-Total: **551,577** lines of code across **3672** files in the top 5 languages.
+Total: **552,060** lines of code across **3674** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 478,221 | 250,229 | 113,487 | 3308 |
-| Xml | 55,370 | 5,847 | 5,565 | 236 |
+| Java | 478,556 | 250,339 | 113,569 | 3310 |
+| Xml | 55,518 | 5,852 | 5,567 | 236 |
 | JavaScript | 4,444 | 686 | 437 | 18 |
 | Svg | 3,888 | 132 | 84 | 8 |
 | Html | 3,887 | 1,606 | 462 | 102 |
@@ -42,22 +42,41 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 8,289 · **Forks**: 5,620 · **Open issues**: 0 · **Contributors**: 173
+- **Stars**: 8,290 · **Forks**: 5,624 · **Open issues**: 0 · **Contributors**: 173
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 434 · **Open PRs**: 73 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 30698
+- **Releases**: 0 · **Merged PRs**: 434 · **Open PRs**: 74 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 30706
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 66 | 49 | 0 | 0 | 441 |
-| last60d | 2026-10-05 | 0 | 104 | 51 | 0 | 0 | 1388 |
-| 90d | 2026-09-05 | 0 | 110 | 51 | 0 | 0 | 1648 |
-| last180d | 2026-06-07 | 0 | 133 | 55 | 0 | 0 | 2078 |
-| 360d | 2025-12-09 | 0 | 182 | 64 | 0 | 0 | 2730 |
-| last720d | 2024-12-14 | 0 | 232 | 66 | 0 | 0 | 3769 |
+| 30d | 2026-11-05 | 0 | 65 | 49 | 0 | 0 | 456 |
+| last60d | 2026-10-06 | 0 | 104 | 52 | 0 | 0 | 1403 |
+| 90d | 2026-09-06 | 0 | 110 | 52 | 0 | 0 | 1663 |
+| last180d | 2026-06-08 | 0 | 132 | 56 | 0 | 0 | 2093 |
+| 360d | 2025-12-10 | 0 | 181 | 65 | 0 | 0 | 2745 |
+| last720d | 2024-12-15 | 0 | 232 | 67 | 0 | 0 | 3777 |
+
+## Distribution status
+
+Reported by **606** distros on [repology.org](https://repology.org/project/tomcat). **1** are ✅ on the latest upstream release, **239** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `11.0.29` | ⚠️ outdated |
+| Debian 14 | `10.1.62` | 🪦 legacy |
+| Debian 13 | `10.1.60` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `10.1.61~us1` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `10.1.61~us1` | ⚠️ outdated |
+| Arch | `9.0.123` | ⚠️ outdated |
+| Homebrew | `11.0.29` | ⚠️ outdated |
+| Fedora rawhide | `10.1.62` | ⚠️ outdated |
+| Nix unstable | `11.0.29` | ⚠️ outdated |
+| Void | `9.0.106` | ⚠️ outdated |
+| Alpine edge | `9.0.123` | ⚠️ outdated |
+| openSUSE Tumbleweed | `9.0.123` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -68,4 +87,4 @@ Install metadata for tomcat lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T03:12:20Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T08:12:23Z._
