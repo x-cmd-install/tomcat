@@ -1,3 +1,31 @@
+- repo: almalinux_8
+  subrepo: AppStream
+  srcname: tomcat
+  visiblename: tomcat
+  version: 9.0.121
+  origversion: 1:9.0.121-1.el8_10
+  status: legacy
+  summary: Apache Servlet/JSP Engine, RI for Servlet 4.0/JSP 2.3 API
+  maintainers:
+    - packager@almalinux.org
+  licenses:
+    - ASL 2.0
+  categories:
+    - Unspecified
+- repo: almalinux_8
+  subrepo: AppStream
+  srcname: tomcat
+  visiblename: tomcat
+  version: 9.0.123
+  origversion: 1:9.0.123-1.el8_10
+  status: outdated
+  summary: Apache Servlet/JSP Engine, RI for Servlet 4.0/JSP 2.3 API
+  maintainers:
+    - packager@almalinux.org
+  licenses:
+    - ASL 2.0
+  categories:
+    - Unspecified
 - repo: almalinux_9
   subrepo: AppStream
   srcname: tomcat
@@ -13,7 +41,7 @@
   visiblename: tomcat
   version: 9.0.121
   origversion: 1:9.0.121-3.el9_9
-  status: outdated
+  status: legacy
   summary: Apache Servlet/JSP Engine, RI for Servlet 4.0/JSP 2.3 API
   maintainers:
     - packager@almalinux.org
@@ -21,12 +49,21 @@
     - ASL 2.0
   categories:
     - Unspecified
-- repo: almalinux_8
+- repo: almalinux_9
   subrepo: AppStream
   srcname: tomcat
+  binnames:
+    - tomcat-webapps
+    - tomcat-el-3.0-api
+    - tomcat-servlet-4.0-api
+    - tomcat-lib
+    - tomcat-jsp-2.3-api
+    - tomcat-docs-webapp
+    - tomcat-admin-webapps
+    - tomcat
   visiblename: tomcat
-  version: 9.0.121
-  origversion: 1:9.0.121-1.el8_10
+  version: 9.0.123
+  origversion: 1:9.0.123-1.el9_9
   status: outdated
   summary: Apache Servlet/JSP Engine, RI for Servlet 4.0/JSP 2.3 API
   maintainers:
@@ -101,6 +138,27 @@
   licenses:
     - Apache-2.0
 - repo: alt_p11
+  srcname: tomcat10
+  binnames:
+    - tomcat10
+    - tomcat10-admin-webapps
+    - tomcat10-el-5.0-api
+    - tomcat10-jsp-3.1-api
+    - tomcat10-lib
+    - tomcat10-servlet-6.0-api
+    - tomcat10-webapps
+  visiblename: tomcat10
+  version: 10.1.62
+  origversion: 1:10.1.62-alt2.p11.1
+  status: outdated
+  summary: Apache Servlet/JSP Engine, RI for Servlet 6.0/JSP 3.1 API
+  maintainers:
+    - slev@altlinux.org
+  licenses:
+    - Apache-2.0
+  categories:
+    - System/Servers
+- repo: alt_p11
   srcname: tomcat
   binnames:
     - tomcat
@@ -118,27 +176,6 @@
   summary: Apache Servlet/JSP Engine, RI for Servlet 4.0/JSP 2.3 API
   maintainers:
     - serjigva@altlinux.org
-  licenses:
-    - Apache-2.0
-  categories:
-    - System/Servers
-- repo: alt_p11
-  srcname: tomcat10
-  binnames:
-    - tomcat10
-    - tomcat10-admin-webapps
-    - tomcat10-el-5.0-api
-    - tomcat10-jsp-3.1-api
-    - tomcat10-lib
-    - tomcat10-servlet-6.0-api
-    - tomcat10-webapps
-  visiblename: tomcat10
-  version: 10.1.61
-  origversion: 1:10.1.61-alt0.p11.1
-  status: outdated
-  summary: Apache Servlet/JSP Engine, RI for Servlet 6.0/JSP 3.1 API
-  maintainers:
-    - slev@altlinux.org
   licenses:
     - Apache-2.0
   categories:
@@ -225,12 +262,56 @@
   visiblename: tomcat
   version: 9.0.121
   origversion: 1:9.0.121-1.el9
+  status: legacy
+  summary: Apache Servlet/JSP Engine, RI for Servlet 4.0/JSP 2.3 API
+  maintainers:
+    - builder@centos.org
+  licenses:
+    - ASL 2.0
+  categories:
+    - Unspecified
+- repo: centos_stream_9
+  subrepo: AppStream
+  srcname: tomcat
+  binnames:
+    - tomcat
+    - tomcat-admin-webapps
+    - tomcat-docs-webapp
+    - tomcat-jsp-2.3-api
+    - tomcat-lib
+    - tomcat-servlet-4.0-api
+    - tomcat-el-3.0-api
+    - tomcat-webapps
+  visiblename: tomcat
+  version: 9.0.123
+  origversion: 1:9.0.123-2.el9
   status: outdated
   summary: Apache Servlet/JSP Engine, RI for Servlet 4.0/JSP 2.3 API
   maintainers:
     - builder@centos.org
   licenses:
     - ASL 2.0
+  categories:
+    - Unspecified
+- repo: centos_stream_10
+  subrepo: AppStream
+  srcname: tomcat
+  binnames:
+    - tomcat
+    - tomcat-admin-webapps
+    - tomcat-docs-webapp
+    - tomcat-jsp-3.1-api
+    - tomcat-lib
+    - tomcat-servlet-6.0-api
+    - tomcat-el-5.0-api
+    - tomcat-webapps
+  visiblename: tomcat
+  version: 10.1.61
+  origversion: 1:10.1.61-1.el10
+  status: outdated
+  summary: Apache Servlet/JSP Engine, RI for Servlet 6.0/JSP 3.1 API
+  licenses:
+    - Apache-2.0
   categories:
     - Unspecified
 - repo: chocolatey
@@ -252,7 +333,7 @@
   visiblename: Apache Tomcat 11
   version: 11.0.29
   origversion: null
-  status: newest
+  status: outdated
   summary: Application Server. Windows 64 bit only. Jakarta EE 11 implementation.
 - repo: debian_12
   subrepo: bookworm-security/main
@@ -300,17 +381,6 @@
     - tmancill@debian.org
   categories:
     - misc
-- repo: parabola
-  subrepo: extra
-  srcname: tomcat9
-  binname: tomcat9
-  visiblename: tomcat9
-  version: 9.0.123
-  origversion: 9.0.123-1
-  status: outdated
-  summary: Open source implementation of the Java Servlet 4.0 and JavaServer Pages 2.3 technologies
-  licenses:
-    - Apache-2.0
 - repo: debian_13
   subrepo: trixie-security/main
   srcname: tomcat10
@@ -341,8 +411,31 @@
     - libtomcat10-java
     - libtomcat10-embed-java
   visiblename: tomcat10
-  version: 10.1.61
-  origversion: 10.1.61-1
+  version: 10.1.62
+  origversion: 10.1.62-1
+  status: legacy
+  maintainers:
+    - pkg-java-maintainers@lists.alioth.debian.org
+    - apo@debian.org
+    - ebourg@apache.org
+    - tmancill@debian.org
+  categories:
+    - misc
+- repo: debian_14
+  subrepo: forky/main
+  srcname: tomcat11
+  binnames:
+    - tomcat11-common
+    - tomcat11
+    - tomcat11-user
+    - libtomcat11-java
+    - libtomcat11-embed-java
+    - tomcat11-admin
+    - tomcat11-examples
+    - tomcat11-docs
+  visiblename: tomcat11
+  version: 11.0.29
+  origversion: 11.0.29-1
   status: outdated
   maintainers:
     - pkg-java-maintainers@lists.alioth.debian.org
@@ -368,23 +461,6 @@
     - misc
 - repo: debian_unstable
   subrepo: sid/main
-  srcname: tomcat10
-  binnames:
-    - libtomcat10-java
-    - libtomcat10-embed-java
-  visiblename: tomcat10
-  version: 10.1.62
-  origversion: 10.1.62-1
-  status: legacy
-  maintainers:
-    - pkg-java-maintainers@lists.alioth.debian.org
-    - apo@debian.org
-    - ebourg@apache.org
-    - tmancill@debian.org
-  categories:
-    - misc
-- repo: debian_unstable
-  subrepo: sid/main
   srcname: tomcat11
   binnames:
     - tomcat11-common
@@ -398,7 +474,7 @@
   visiblename: tomcat11
   version: 11.0.29
   origversion: 11.0.29-1
-  status: newest
+  status: outdated
   maintainers:
     - pkg-java-maintainers@lists.alioth.debian.org
     - apo@debian.org
@@ -421,6 +497,23 @@
     - tmancill@debian.org
   categories:
     - misc
+- repo: debian_unstable
+  subrepo: sid/main
+  srcname: tomcat10
+  binnames:
+    - libtomcat10-java
+    - libtomcat10-embed-java
+  visiblename: tomcat10
+  version: 10.1.62
+  origversion: 10.1.62-1
+  status: legacy
+  maintainers:
+    - pkg-java-maintainers@lists.alioth.debian.org
+    - apo@debian.org
+    - ebourg@apache.org
+    - tmancill@debian.org
+  categories:
+    - misc
 - repo: devuan_unstable
   subrepo: unstable/main
   srcname: tomcat10
@@ -453,7 +546,7 @@
   visiblename: tomcat11
   version: 11.0.29
   origversion: 11.0.29-1
-  status: newest
+  status: outdated
   maintainers:
     - pkg-java-maintainers@lists.alioth.debian.org
     - apo@debian.org
@@ -488,6 +581,13 @@
     - fallback-mnt-exherbo@repology
   categories:
     - www-servers
+- repo: homebrew
+  srcname: tomcat
+  visiblename: tomcat
+  version: 11.0.29
+  origversion: null
+  status: outdated
+  summary: Implementation of Java Servlet and JavaServer Pages
 - repo: fedora_43
   subrepo: updates
   srcname: tomcat
@@ -576,6 +676,13 @@
     - Apache-2.0
   categories:
     - Unspecified
+- repo: homebrew
+  srcname: tomcat@10
+  visiblename: tomcat@10
+  version: 10.1.62
+  origversion: null
+  status: legacy
+  summary: Implementation of Java Servlet and JavaServer Pages
 - repo: fedora_rawhide
   subrepo: development
   srcname: tomcat
@@ -591,8 +698,8 @@
     - tomcat-servlet-6.0-api
     - tomcat-el-5.0-api
   visiblename: tomcat
-  version: 10.1.61
-  origversion: 1:10.1.61-1.fc46
+  version: 10.1.62
+  origversion: 1:10.1.62-1.fc46
   status: outdated
   summary: Apache Tomcat - Servlet and JSP engine for system-wide deployment
   licenses:
@@ -604,27 +711,20 @@
   binname: tomcat101
   visiblename: www/tomcat101
   version: 10.1.62
-  origversion: null
+  origversion: 10.1.62_1
   status: legacy
   summary: Open-source Java web server by Apache, 10.1.x branch
   maintainers:
     - vvd@freebsd.org
   categories:
     - www
-- repo: homebrew
-  srcname: tomcat@9
-  visiblename: tomcat@9
-  version: 9.0.124
-  origversion: null
-  status: legacy
-  summary: Implementation of Java Servlet and JavaServer Pages
 - repo: freebsd
   srcname: www/tomcat110
   binname: tomcat110
   visiblename: www/tomcat110
   version: 11.0.29
-  origversion: null
-  status: newest
+  origversion: 11.0.29_1
+  status: outdated
   summary: Open-source Java web server by Apache, 11.0.x branch
   maintainers:
     - vvd@freebsd.org
@@ -635,7 +735,7 @@
   binname: tomcat9
   visiblename: www/tomcat9
   version: 9.0.124
-  origversion: null
+  origversion: 9.0.124_1
   status: legacy
   summary: Open-source Java web server by Apache, 9.0.x branch
   maintainers:
@@ -673,7 +773,7 @@
   visiblename: www-servers/tomcat
   version: 11.0.29
   origversion: 11.0.29-r1
-  status: newest
+  status: outdated
   summary: Tomcat Servlet-6.1/JSP-4.0/EL-6.0/WebSocket-2.2/JASPIC-3.1 Container
   maintainers:
     - java@gentoo.org
@@ -682,16 +782,9 @@
   categories:
     - www-servers
 - repo: homebrew
-  srcname: tomcat
-  visiblename: tomcat
-  version: 11.0.29
-  origversion: null
-  status: newest
-  summary: Implementation of Java Servlet and JavaServer Pages
-- repo: homebrew
-  srcname: tomcat@10
-  visiblename: tomcat@10
-  version: 10.1.62
+  srcname: tomcat@9
+  visiblename: tomcat@9
+  version: 9.0.124
   origversion: null
   status: legacy
   summary: Implementation of Java Servlet and JavaServer Pages
@@ -702,8 +795,31 @@
     - libtomcat10-java
     - libtomcat10-embed-java
   visiblename: tomcat10
-  version: 10.1.61
-  origversion: 10.1.61-1
+  version: 10.1.62
+  origversion: 10.1.62-1
+  status: legacy
+  maintainers:
+    - pkg-java-maintainers@lists.alioth.debian.org
+    - apo@debian.org
+    - ebourg@apache.org
+    - tmancill@debian.org
+  categories:
+    - misc
+- repo: kali_rolling
+  subrepo: main
+  srcname: tomcat11
+  binnames:
+    - tomcat11-common
+    - tomcat11
+    - tomcat11-user
+    - libtomcat11-java
+    - libtomcat11-embed-java
+    - tomcat11-admin
+    - tomcat11-examples
+    - tomcat11-docs
+  visiblename: tomcat11
+  version: 11.0.29
+  origversion: 11.0.29-1
   status: outdated
   maintainers:
     - pkg-java-maintainers@lists.alioth.debian.org
@@ -718,9 +834,9 @@
   binnames:
     - libtomcat9-java
   visiblename: tomcat9
-  version: 9.0.122
-  origversion: 9.0.122-1
-  status: outdated
+  version: 9.0.124
+  origversion: 9.0.124-1
+  status: legacy
   maintainers:
     - pkg-java-maintainers@lists.alioth.debian.org
     - ebourg@apache.org
@@ -732,7 +848,7 @@
   visiblename: www-servers/tomcat
   version: 11.0.29
   origversion: 11.0.29-r1
-  status: newest
+  status: outdated
   summary: Tomcat Servlet-6.1/JSP-4.0/EL-6.0/WebSocket-2.2/JASPIC-3.1 Container
   maintainers:
     - java@gentoo.org
@@ -854,17 +970,6 @@
     - Development/Java
 - repo: manjaro_stable
   subrepo: extra
-  srcname: tomcat10
-  binname: tomcat10
-  visiblename: tomcat10
-  version: 10.1.61
-  origversion: 10.1.61-1
-  status: outdated
-  summary: Open source implementation of the Java Servlet 5.0 and JavaServer Pages 3.0 technologies
-  licenses:
-    - Apache-2.0
-- repo: manjaro_stable
-  subrepo: extra
   srcname: tomcat9
   binname: tomcat9
   visiblename: tomcat9
@@ -872,6 +977,17 @@
   origversion: 9.0.123-1
   status: outdated
   summary: Open source implementation of the Java Servlet 4.0 and JavaServer Pages 2.3 technologies
+  licenses:
+    - Apache-2.0
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: tomcat10
+  binname: tomcat10
+  visiblename: tomcat10
+  version: 10.1.61
+  origversion: 10.1.61-1
+  status: outdated
+  summary: Open source implementation of the Java Servlet 5.0 and JavaServer Pages 3.0 technologies
   licenses:
     - Apache-2.0
 - repo: manjaro_testing
@@ -929,12 +1045,56 @@
     - anthony@roussel.dev
   licenses:
     - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: tomcat
+  visiblename: apache-tomcat
+  version: 11.0.29
+  origversion: null
+  status: outdated
+  summary: Implementation of the Java Servlet and JavaServer Pages technologies
+  maintainers:
+    - anthony@roussel.dev
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: tomcat11
+  visiblename: apache-tomcat
+  version: 11.0.29
+  origversion: null
+  status: outdated
+  summary: Implementation of the Java Servlet and JavaServer Pages technologies
+  maintainers:
+    - anthony@roussel.dev
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: tomcat10
+  visiblename: apache-tomcat
+  version: 10.1.62
+  origversion: null
+  status: legacy
+  summary: Implementation of the Java Servlet and JavaServer Pages technologies
+  maintainers:
+    - anthony@roussel.dev
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: tomcat9
+  visiblename: apache-tomcat
+  version: 9.0.124
+  origversion: null
+  status: legacy
+  summary: Implementation of the Java Servlet and JavaServer Pages technologies
+  maintainers:
+    - anthony@roussel.dev
+  licenses:
+    - Apache-2.0
 - repo: nix_unstable
   srcname: tomcat
   visiblename: apache-tomcat
   version: 11.0.29
   origversion: null
-  status: newest
+  status: outdated
   summary: Implementation of the Java Servlet and JavaServer Pages technologies
   maintainers:
     - anthony@roussel.dev
@@ -945,7 +1105,7 @@
   visiblename: apache-tomcat
   version: 11.0.29
   origversion: null
-  status: newest
+  status: outdated
   summary: Implementation of the Java Servlet and JavaServer Pages technologies
   maintainers:
     - anthony@roussel.dev
@@ -954,9 +1114,9 @@
 - repo: nix_unstable
   srcname: tomcat10
   visiblename: apache-tomcat
-  version: 10.1.61
+  version: 10.1.62
   origversion: null
-  status: outdated
+  status: legacy
   summary: Implementation of the Java Servlet and JavaServer Pages technologies
   maintainers:
     - anthony@roussel.dev
@@ -1051,7 +1211,7 @@
   visiblename: www/tomcat/v11
   version: 11.0.29
   origversion: null
-  status: newest
+  status: outdated
   summary: Apache's Jakarta EE 11 server for Java web applications
   maintainers:
     - ports@openbsd.org
@@ -1063,7 +1223,7 @@
   visiblename: www/tomcat/v11
   version: 11.0.29
   origversion: null
-  status: newest
+  status: outdated
   summary: Apache's Jakarta EE 11 server for Java web applications
   maintainers:
     - ports@openbsd.org
@@ -1075,7 +1235,7 @@
   visiblename: www/tomcat/v11
   version: 11.0.29
   origversion: null
-  status: newest
+  status: outdated
   summary: example applications and full documentation for Tomcat 11
   maintainers:
     - ports@openbsd.org
@@ -1187,7 +1347,7 @@
   visiblename: apache-tomcat
   version: 11.0.29
   origversion: null
-  status: newest
+  status: outdated
   summary: Tomcat 11 Servlet/JSP Container
   categories:
     - Web Services/Application and Web Servers
@@ -1198,7 +1358,7 @@
   visiblename: apache-tomcat
   version: 11.0.29
   origversion: null
-  status: newest
+  status: outdated
   summary: Tomcat 11 Servlet/JSP Container - admin applications
   categories:
     - Web Services/Application and Web Servers
@@ -1209,7 +1369,7 @@
   visiblename: apache-tomcat
   version: 11.0.29
   origversion: null
-  status: newest
+  status: outdated
   summary: Tomcat 11 Servlet/JSP Container - example applications
   categories:
     - Web Services/Application and Web Servers
@@ -1221,7 +1381,7 @@
   visiblename: apache-tomcat
   version: 11.0.29
   origversion: 11.0.29-1mamba
-  status: newest
+  status: outdated
   summary: Apache Servlet/JSP Engine, RI for Servlet 3.0/JSP 2.2 API
   maintainers:
     - silvan@openmamba.org
@@ -1229,17 +1389,6 @@
     - Apache License 2.0
   categories:
     - System/Servers
-- repo: parabola
-  subrepo: extra
-  srcname: tomcat10
-  binname: tomcat10
-  visiblename: tomcat10
-  version: 10.1.61
-  origversion: 10.1.61-1
-  status: outdated
-  summary: Open source implementation of the Java Servlet 5.0 and JavaServer Pages 3.0 technologies
-  licenses:
-    - Apache-2.0
 - repo: openmandriva_rolling
   subrepo: main/release
   srcname: apache-tomcat
@@ -1264,7 +1413,7 @@
   visiblename: apache-tomcat
   version: 11.0.29
   origversion: 11.0.29-1
-  status: newest
+  status: outdated
   summary: Java Servlet 6.1 and JSP 4.0 container
   maintainers:
     - bero@lindev.ch
@@ -1345,7 +1494,7 @@
   categories:
     - Productivity/Networking/Web/Servers
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: tomcat10
   binnames:
     - tomcat10-common
@@ -1368,7 +1517,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: tomcat10
   binnames:
     - tomcat10-common
@@ -1382,6 +1531,29 @@
   visiblename: tomcat10
   version: 10.1.60
   origversion: 10.1.60-1~deb13u1
+  status: outdated
+  maintainers:
+    - pkg-java-maintainers@lists.alioth.debian.org
+    - apo@debian.org
+    - ebourg@apache.org
+    - tmancill@debian.org
+  categories:
+    - misc
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: tomcat10
+  binnames:
+    - tomcat10-common
+    - tomcat10
+    - tomcat10-user
+    - libtomcat10-java
+    - libtomcat10-embed-java
+    - tomcat10-admin
+    - tomcat10-examples
+    - tomcat10-docs
+  visiblename: tomcat10
+  version: 10.1.60
+  origversion: 10.1.60-1~deb12u1
   status: outdated
   maintainers:
     - pkg-java-maintainers@lists.alioth.debian.org
@@ -1425,29 +1597,6 @@
     - tmancill@debian.org
   categories:
     - java
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: tomcat10
-  binnames:
-    - tomcat10-common
-    - tomcat10
-    - tomcat10-user
-    - libtomcat10-java
-    - libtomcat10-embed-java
-    - tomcat10-admin
-    - tomcat10-examples
-    - tomcat10-docs
-  visiblename: tomcat10
-  version: 10.1.60
-  origversion: 10.1.60-1~deb12u1
-  status: outdated
-  maintainers:
-    - pkg-java-maintainers@lists.alioth.debian.org
-    - apo@debian.org
-    - ebourg@apache.org
-    - tmancill@debian.org
-  categories:
-    - misc
 - repo: raspbian_stable
   subrepo: main
   srcname: tomcat10
@@ -1478,8 +1627,31 @@
     - libtomcat10-java
     - libtomcat10-embed-java
   visiblename: tomcat10
-  version: 10.1.61
-  origversion: 10.1.61-1
+  version: 10.1.62
+  origversion: 10.1.62-1
+  status: legacy
+  maintainers:
+    - pkg-java-maintainers@lists.alioth.debian.org
+    - apo@debian.org
+    - ebourg@apache.org
+    - tmancill@debian.org
+  categories:
+    - misc
+- repo: raspbian_testing
+  subrepo: main
+  srcname: tomcat11
+  binnames:
+    - tomcat11-common
+    - tomcat11
+    - tomcat11-user
+    - libtomcat11-java
+    - libtomcat11-embed-java
+    - tomcat11-admin
+    - tomcat11-examples
+    - tomcat11-docs
+  visiblename: tomcat11
+  version: 11.0.29
+  origversion: 11.0.29-1
   status: outdated
   maintainers:
     - pkg-java-maintainers@lists.alioth.debian.org
@@ -1509,6 +1681,20 @@
   visiblename: tomcat
   version: 9.0.121
   origversion: 1:9.0.121-1.el8_10
+  status: legacy
+  summary: Apache Servlet/JSP Engine, RI for Servlet 4.0/JSP 2.3 API
+  maintainers:
+    - infrastructure@rockylinux.org
+  licenses:
+    - ASL 2.0
+  categories:
+    - Unspecified
+- repo: rocky_8
+  subrepo: AppStream
+  srcname: tomcat
+  visiblename: tomcat
+  version: 9.0.123
+  origversion: 1:9.0.123-1.el8_10
   status: outdated
   summary: Apache Servlet/JSP Engine, RI for Servlet 4.0/JSP 2.3 API
   maintainers:
@@ -1517,15 +1703,6 @@
     - ASL 2.0
   categories:
     - Unspecified
-- repo: wikidata
-  srcname: Q507430
-  visiblename: Apache Tomcat
-  version: 11.0.29
-  origversion: null
-  status: newest
-  summary: an implementation of the Java Servlet, JavaServer Pages, Java Expression Language and Java WebSocket technologies
-  licenses:
-    - Apache License 2.0
 - repo: rocky_9
   subrepo: AppStream
   srcname: tomcat
@@ -1541,6 +1718,29 @@
   visiblename: tomcat
   version: 9.0.121
   origversion: 1:9.0.121-3.el9_9
+  status: legacy
+  summary: Apache Servlet/JSP Engine, RI for Servlet 4.0/JSP 2.3 API
+  maintainers:
+    - releng@rockylinux.org
+  licenses:
+    - ASL 2.0
+  categories:
+    - Unspecified
+- repo: rocky_9
+  subrepo: AppStream
+  srcname: tomcat
+  binnames:
+    - tomcat
+    - tomcat-admin-webapps
+    - tomcat-docs-webapp
+    - tomcat-jsp-2.3-api
+    - tomcat-lib
+    - tomcat-servlet-4.0-api
+    - tomcat-el-3.0-api
+    - tomcat-webapps
+  visiblename: tomcat
+  version: 9.0.123
+  origversion: 1:9.0.123-1.el9_9
   status: outdated
   summary: Apache Servlet/JSP Engine, RI for Servlet 4.0/JSP 2.3 API
   maintainers:
@@ -1555,7 +1755,7 @@
   visiblename: tomcat
   version: 11.0.29
   origversion: null
-  status: newest
+  status: outdated
   licenses:
     - Apache-2.0
 - repo: scoop
@@ -1582,7 +1782,7 @@
   visiblename: tomcat11
   version: 11.0.29
   origversion: null
-  status: newest
+  status: outdated
   licenses:
     - Apache-2.0
 - repo: slackbuilds
@@ -1612,7 +1812,7 @@
   srcname: tomcat
   binname: tomcat
   visiblename: tomcat
-  version: 11.0.29
+  version: 11.0.30
   origversion: null
   status: newest
   summary: Open source implementation of the Jakarta Servlet, Pages and WebSocket technologies
@@ -1664,6 +1864,15 @@
     - tmancill@debian.org
   categories:
     - universe/misc
+- repo: wikidata
+  srcname: Q507430
+  visiblename: Apache Tomcat
+  version: 11.0.29
+  origversion: null
+  status: outdated
+  summary: an implementation of the Java Servlet, JavaServer Pages, Java Expression Language and Java WebSocket technologies
+  licenses:
+    - Apache License 2.0
 - repo: ubuntu_26_04
   subrepo: resolute-updates/universe
   srcname: tomcat11
@@ -1794,654 +2003,21 @@
     - tmancill@debian.org
   categories:
     - universe/misc
-- repo: amazon_2
-  srcname: tomcat
-  visiblename: tomcat
-  version: 7.0.76
-  origversion: 7.0.76-10.amzn2.0.15
+- repo: ubuntu_27_04_proposed
+  subrepo: tenacious-proposed/universe
+  srcname: tomcat9
+  binnames:
+    - libtomcat9-java
+  visiblename: tomcat9
+  version: 9.0.124
+  origversion: 9.0.124-1
   status: outdated
-  summary: Apache Servlet/JSP Engine, RI for Servlet 3.0/JSP 2.2 API
-  licenses:
-    - ASL 2.0
-  categories:
-    - System Environment/Daemons
-  vulnerable: true
-- repo: amazon_1
-  subrepo: updates
-  srcname: tomcat7
-  visiblename: tomcat7
-  version: 7.0.100
-  origversion: 7.0.100-1.36.amzn1
-  status: legacy
-  summary: Apache Servlet/JSP Engine, RI for Servlet 3.0/JSP 2.2 API
-  licenses:
-    - ASL 2.0
-  categories:
-    - System Environment/Daemons
-  vulnerable: true
-- repo: amazon_2
-  srcname: tomcat
-  visiblename: tomcat
-  version: 7.0.76
-  origversion: 7.0.76-10.amzn2.0.16
-  status: outdated
-  summary: Apache Servlet/JSP Engine, RI for Servlet 3.0/JSP 2.2 API
-  licenses:
-    - ASL 2.0
-  categories:
-    - System Environment/Daemons
-  vulnerable: true
-- repo: amazon_2
-  srcname: tomcat
-  visiblename: tomcat
-  version: 7.0.76
-  origversion: 7.0.76-10.amzn2.0.17
-  status: outdated
-  summary: Apache Servlet/JSP Engine, RI for Servlet 3.0/JSP 2.2 API
-  licenses:
-    - ASL 2.0
-  categories:
-    - System Environment/Daemons
-  vulnerable: true
-- repo: amazon_1
-  subrepo: updates
-  srcname: tomcat7
-  visiblename: tomcat7
-  version: 7.0.104
-  origversion: 7.0.104-1.38.amzn1
-  status: legacy
-  summary: Apache Servlet/JSP Engine, RI for Servlet 3.0/JSP 2.2 API
-  licenses:
-    - ASL 2.0
-  categories:
-    - System Environment/Daemons
-  vulnerable: true
-- repo: almalinux_8
-  subrepo: AppStream
-  srcname: tomcat
-  visiblename: tomcat
-  version: 9.0.87
-  origversion: 1:9.0.87-2.el8_10
-  status: legacy
-  summary: Apache Servlet/JSP Engine, RI for Servlet 4.0/JSP 2.3 API
   maintainers:
-    - packager@almalinux.org
-  licenses:
-    - ASL 2.0
+    - pkg-java-maintainers@lists.alioth.debian.org
+    - ebourg@apache.org
+    - tmancill@debian.org
   categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_2
-  srcname: tomcat
-  visiblename: tomcat
-  version: 7.0.76
-  origversion: 7.0.76-10.amzn2.0.19
-  status: outdated
-  summary: Apache Servlet/JSP Engine, RI for Servlet 3.0/JSP 2.2 API
-  licenses:
-    - ASL 2.0
-  categories:
-    - System Environment/Daemons
-  vulnerable: true
-- repo: amazon_1
-  subrepo: updates
-  srcname: tomcat7
-  visiblename: tomcat7
-  version: 7.0.107
-  origversion: 7.0.107-1.39.amzn1
-  status: legacy
-  summary: Apache Servlet/JSP Engine, RI for Servlet 3.0/JSP 2.2 API
-  licenses:
-    - ASL 2.0
-  categories:
-    - System Environment/Daemons
-  vulnerable: true
-- repo: amazon_1
-  subrepo: updates
-  srcname: tomcat7
-  visiblename: tomcat7
-  version: 7.0.108
-  origversion: 7.0.108-1.40.amzn1
-  status: legacy
-  summary: Apache Servlet/JSP Engine, RI for Servlet 3.0/JSP 2.2 API
-  licenses:
-    - ASL 2.0
-  categories:
-    - System Environment/Daemons
-  vulnerable: true
-- repo: amazon_1
-  subrepo: updates
-  srcname: tomcat7
-  visiblename: tomcat7
-  version: 7.0.109
-  origversion: 7.0.109-1.41.amzn1
-  status: legacy
-  summary: Apache Servlet/JSP Engine, RI for Servlet 3.0/JSP 2.2 API
-  licenses:
-    - ASL 2.0
-  categories:
-    - System Environment/Daemons
-  vulnerable: true
-- repo: amazon_2
-  srcname: tomcat
-  visiblename: tomcat
-  version: 7.0.76
-  origversion: 7.0.76-10.amzn2.0.2
-  status: outdated
-  summary: Apache Servlet/JSP Engine, RI for Servlet 3.0/JSP 2.2 API
-  licenses:
-    - ASL 2.0
-  categories:
-    - System Environment/Daemons
-  vulnerable: true
-- repo: amazon_2
-  srcname: tomcat
-  visiblename: tomcat
-  version: 7.0.76
-  origversion: 7.0.76-10.amzn2.0.20
-  status: outdated
-  summary: Apache Servlet/JSP Engine, RI for Servlet 3.0/JSP 2.2 API
-  licenses:
-    - ASL 2.0
-  categories:
-    - System Environment/Daemons
-  vulnerable: true
-- repo: amazon_1
-  subrepo: updates
-  srcname: tomcat7
-  visiblename: tomcat7
-  version: 7.0.109
-  origversion: 7.0.109-1.42.amzn1
-  status: legacy
-  summary: Apache Servlet/JSP Engine, RI for Servlet 3.0/JSP 2.2 API
-  licenses:
-    - ASL 2.0
-  categories:
-    - System Environment/Daemons
-  vulnerable: true
-- repo: amazon_1
-  subrepo: updates
-  srcname: tomcat7
-  visiblename: tomcat7
-  version: 7.0.90
-  origversion: 7.0.90-1.33.amzn1
-  status: legacy
-  summary: Apache Servlet/JSP Engine, RI for Servlet 3.0/JSP 2.2 API
-  licenses:
-    - ASL 2.0
-  categories:
-    - System Environment/Daemons
-  vulnerable: true
-- repo: amazon_2
-  srcname: tomcat
-  visiblename: tomcat
-  version: 7.0.76
-  origversion: 7.0.76-10.amzn2.0.3
-  status: outdated
-  summary: Apache Servlet/JSP Engine, RI for Servlet 3.0/JSP 2.2 API
-  licenses:
-    - ASL 2.0
-  categories:
-    - System Environment/Daemons
-  vulnerable: true
-- repo: amazon_1
-  subrepo: updates
-  srcname: tomcat7
-  visiblename: tomcat7
-  version: 7.0.91
-  origversion: 7.0.91-1.34.amzn1
-  status: legacy
-  summary: Apache Servlet/JSP Engine, RI for Servlet 3.0/JSP 2.2 API
-  licenses:
-    - ASL 2.0
-  categories:
-    - System Environment/Daemons
-  vulnerable: true
-- repo: amazon_1
-  subrepo: updates
-  srcname: tomcat7
-  visiblename: tomcat7
-  version: 7.0.94
-  origversion: 7.0.94-1.35.amzn1
-  status: legacy
-  summary: Apache Servlet/JSP Engine, RI for Servlet 3.0/JSP 2.2 API
-  licenses:
-    - ASL 2.0
-  categories:
-    - System Environment/Daemons
-  vulnerable: true
-- repo: almalinux_8
-  subrepo: AppStream
-  srcname: tomcat
-  visiblename: tomcat
-  version: 9.0.87
-  origversion: 1:9.0.87-1.el8_10.6
-  status: legacy
-  summary: Apache Servlet/JSP Engine, RI for Servlet 4.0/JSP 2.3 API
-  maintainers:
-    - packager@almalinux.org
-  licenses:
-    - ASL 2.0
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: almalinux_8
-  subrepo: AppStream
-  srcname: tomcat
-  visiblename: tomcat
-  version: 9.0.87
-  origversion: 1:9.0.87-1.el8_10.7
-  status: legacy
-  summary: Apache Servlet/JSP Engine, RI for Servlet 4.0/JSP 2.3 API
-  maintainers:
-    - packager@almalinux.org
-  licenses:
-    - ASL 2.0
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_1
-  subrepo: updates
-  srcname: tomcat8
-  visiblename: tomcat8
-  version: 8.5.99
-  origversion: 8.5.99-1.97.amzn1
-  status: outdated
-  summary: Apache Servlet/JSP Engine, RI for Servlet 3.1/JSP 2.3 API
-  licenses:
-    - ASL 2.0
-  categories:
-    - System Environment/Daemons
-  vulnerable: true
-- repo: almalinux_8
-  subrepo: AppStream
-  srcname: tomcat
-  visiblename: tomcat
-  version: 9.0.120
-  origversion: 1:9.0.120-1.el8_10
-  status: legacy
-  summary: Apache Servlet/JSP Engine, RI for Servlet 4.0/JSP 2.3 API
-  maintainers:
-    - packager@almalinux.org
-  licenses:
-    - ASL 2.0
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: almalinux_8
-  subrepo: AppStream
-  srcname: tomcat
-  visiblename: tomcat
-  version: 9.0.62
-  origversion: 1:9.0.62-30.el8
-  status: legacy
-  summary: Apache Servlet/JSP Engine, RI for Servlet 4.0/JSP 2.3 API
-  maintainers:
-    - packager@almalinux.org
-  licenses:
-    - ASL 2.0
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: almalinux_8
-  subrepo: AppStream
-  srcname: tomcat
-  visiblename: tomcat
-  version: 9.0.87
-  origversion: 1:9.0.87-1.el8_10.1.alma.1
-  status: legacy
-  summary: Apache Servlet/JSP Engine, RI for Servlet 4.0/JSP 2.3 API
-  maintainers:
-    - packager@almalinux.org
-  licenses:
-    - ASL 2.0
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: almalinux_8
-  subrepo: AppStream
-  srcname: tomcat
-  visiblename: tomcat
-  version: 9.0.87
-  origversion: 1:9.0.87-1.el8_10.2
-  status: legacy
-  summary: Apache Servlet/JSP Engine, RI for Servlet 4.0/JSP 2.3 API
-  maintainers:
-    - packager@almalinux.org
-  licenses:
-    - ASL 2.0
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: almalinux_8
-  subrepo: AppStream
-  srcname: tomcat
-  visiblename: tomcat
-  version: 9.0.87
-  origversion: 1:9.0.87-1.el8_10.3
-  status: legacy
-  summary: Apache Servlet/JSP Engine, RI for Servlet 4.0/JSP 2.3 API
-  maintainers:
-    - packager@almalinux.org
-  licenses:
-    - ASL 2.0
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: almalinux_8
-  subrepo: AppStream
-  srcname: tomcat
-  visiblename: tomcat
-  version: 9.0.87
-  origversion: 1:9.0.87-1.el8_10.4
-  status: legacy
-  summary: Apache Servlet/JSP Engine, RI for Servlet 4.0/JSP 2.3 API
-  maintainers:
-    - packager@almalinux.org
-  licenses:
-    - ASL 2.0
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_1
-  subrepo: updates
-  srcname: tomcat8
-  visiblename: tomcat8
-  version: 8.5.99
-  origversion: 8.5.99-1.98.amzn1
-  status: outdated
-  summary: Apache Servlet/JSP Engine, RI for Servlet 3.1/JSP 2.3 API
-  licenses:
-    - ASL 2.0
-  categories:
-    - System Environment/Daemons
-  vulnerable: true
-- repo: amazon_1
-  subrepo: main
-  srcname: tomcat8
-  visiblename: tomcat8
-  version: 8.5.29
-  origversion: 8.5.29-1.77.amzn1
-  status: legacy
-  summary: Apache Servlet/JSP Engine, RI for Servlet 3.1/JSP 2.3 API
-  licenses:
-    - ASL 2.0
-  categories:
-    - System Environment/Daemons
-  vulnerable: true
-- repo: amazon_1
-  subrepo: main
-  srcname: tomcat80
-  visiblename: tomcat80
-  version: 8.0.50
-  origversion: 8.0.50-1.79.amzn1
-  status: legacy
-  summary: Apache Servlet/JSP Engine, RI for Servlet 3.1/JSP 2.3 API
-  licenses:
-    - ASL 2.0
-  categories:
-    - System Environment/Daemons
-  vulnerable: true
-- repo: amazon_1
-  subrepo: main
-  srcname: tomcat7
-  visiblename: tomcat7
-  version: 7.0.85
-  origversion: 7.0.85-1.32.amzn1
-  status: legacy
-  summary: Apache Servlet/JSP Engine, RI for Servlet 3.0/JSP 2.2 API
-  licenses:
-    - ASL 2.0
-  categories:
-    - System Environment/Daemons
-  vulnerable: true
-- repo: amazon_1
-  subrepo: updates
-  srcname: tomcat8
-  visiblename: tomcat8
-  version: 8.5.32
-  origversion: 8.5.32-1.78.amzn1
-  status: legacy
-  summary: Apache Servlet/JSP Engine, RI for Servlet 3.1/JSP 2.3 API
-  licenses:
-    - ASL 2.0
-  categories:
-    - System Environment/Daemons
-  vulnerable: true
-- repo: amazon_1
-  subrepo: updates
-  srcname: tomcat8
-  visiblename: tomcat8
-  version: 8.5.40
-  origversion: 8.5.40-1.79.amzn1
-  status: legacy
-  summary: Apache Servlet/JSP Engine, RI for Servlet 3.1/JSP 2.3 API
-  licenses:
-    - ASL 2.0
-  categories:
-    - System Environment/Daemons
-  vulnerable: true
-- repo: amazon_1
-  subrepo: updates
-  srcname: tomcat8
-  visiblename: tomcat8
-  version: 8.5.42
-  origversion: 8.5.42-1.80.amzn1
-  status: legacy
-  summary: Apache Servlet/JSP Engine, RI for Servlet 3.1/JSP 2.3 API
-  licenses:
-    - ASL 2.0
-  categories:
-    - System Environment/Daemons
-  vulnerable: true
-- repo: amazon_1
-  subrepo: updates
-  srcname: tomcat8
-  visiblename: tomcat8
-  version: 8.5.50
-  origversion: 8.5.50-1.82.amzn1
-  status: legacy
-  summary: Apache Servlet/JSP Engine, RI for Servlet 3.1/JSP 2.3 API
-  licenses:
-    - ASL 2.0
-  categories:
-    - System Environment/Daemons
-  vulnerable: true
-- repo: amazon_1
-  subrepo: updates
-  srcname: tomcat8
-  visiblename: tomcat8
-  version: 8.5.51
-  origversion: 8.5.51-1.83.amzn1
-  status: legacy
-  summary: Apache Servlet/JSP Engine, RI for Servlet 3.1/JSP 2.3 API
-  licenses:
-    - ASL 2.0
-  categories:
-    - System Environment/Daemons
-  vulnerable: true
-- repo: amazon_1
-  subrepo: updates
-  srcname: tomcat8
-  visiblename: tomcat8
-  version: 8.5.56
-  origversion: 8.5.56-1.84.amzn1
-  status: legacy
-  summary: Apache Servlet/JSP Engine, RI for Servlet 3.1/JSP 2.3 API
-  licenses:
-    - ASL 2.0
-  categories:
-    - System Environment/Daemons
-  vulnerable: true
-- repo: amazon_1
-  subrepo: updates
-  srcname: tomcat8
-  visiblename: tomcat8
-  version: 8.5.57
-  origversion: 8.5.57-1.85.amzn1
-  status: legacy
-  summary: Apache Servlet/JSP Engine, RI for Servlet 3.1/JSP 2.3 API
-  licenses:
-    - ASL 2.0
-  categories:
-    - System Environment/Daemons
-  vulnerable: true
-- repo: amazon_1
-  subrepo: updates
-  srcname: tomcat8
-  visiblename: tomcat8
-  version: 8.5.60
-  origversion: 8.5.60-1.86.amzn1
-  status: legacy
-  summary: Apache Servlet/JSP Engine, RI for Servlet 3.1/JSP 2.3 API
-  licenses:
-    - ASL 2.0
-  categories:
-    - System Environment/Daemons
-  vulnerable: true
-- repo: amazon_1
-  subrepo: updates
-  srcname: tomcat8
-  visiblename: tomcat8
-  version: 8.5.63
-  origversion: 8.5.63-1.87.amzn1
-  status: legacy
-  summary: Apache Servlet/JSP Engine, RI for Servlet 3.1/JSP 2.3 API
-  licenses:
-    - ASL 2.0
-  categories:
-    - System Environment/Daemons
-  vulnerable: true
-- repo: amazon_1
-  subrepo: updates
-  srcname: tomcat8
-  visiblename: tomcat8
-  version: 8.5.69
-  origversion: 8.5.69-1.88.amzn1
-  status: legacy
-  summary: Apache Servlet/JSP Engine, RI for Servlet 3.1/JSP 2.3 API
-  licenses:
-    - ASL 2.0
-  categories:
-    - System Environment/Daemons
-  vulnerable: true
-- repo: amazon_1
-  subrepo: updates
-  srcname: tomcat8
-  visiblename: tomcat8
-  version: 8.5.72
-  origversion: 8.5.72-1.89.amzn1
-  status: legacy
-  summary: Apache Servlet/JSP Engine, RI for Servlet 3.1/JSP 2.3 API
-  licenses:
-    - ASL 2.0
-  categories:
-    - System Environment/Daemons
-  vulnerable: true
-- repo: amazon_1
-  subrepo: updates
-  srcname: tomcat8
-  visiblename: tomcat8
-  version: 8.5.75
-  origversion: 8.5.75-1.90.amzn1
-  status: legacy
-  summary: Apache Servlet/JSP Engine, RI for Servlet 3.1/JSP 2.3 API
-  licenses:
-    - ASL 2.0
-  categories:
-    - System Environment/Daemons
-  vulnerable: true
-- repo: amazon_1
-  subrepo: updates
-  srcname: tomcat8
-  visiblename: tomcat8
-  version: 8.5.81
-  origversion: 8.5.81-1.91.amzn1
-  status: legacy
-  summary: Apache Servlet/JSP Engine, RI for Servlet 3.1/JSP 2.3 API
-  licenses:
-    - ASL 2.0
-  categories:
-    - System Environment/Daemons
-  vulnerable: true
-- repo: amazon_1
-  subrepo: updates
-  srcname: tomcat8
-  visiblename: tomcat8
-  version: 8.5.87
-  origversion: 8.5.87-1.92.amzn1
-  status: legacy
-  summary: Apache Servlet/JSP Engine, RI for Servlet 3.1/JSP 2.3 API
-  licenses:
-    - ASL 2.0
-  categories:
-    - System Environment/Daemons
-  vulnerable: true
-- repo: amazon_1
-  subrepo: updates
-  srcname: tomcat8
-  visiblename: tomcat8
-  version: 8.5.89
-  origversion: 8.5.89-1.93.amzn1
-  status: legacy
-  summary: Apache Servlet/JSP Engine, RI for Servlet 3.1/JSP 2.3 API
-  licenses:
-    - ASL 2.0
-  categories:
-    - System Environment/Daemons
-  vulnerable: true
-- repo: amazon_1
-  subrepo: updates
-  srcname: tomcat8
-  visiblename: tomcat8
-  version: 8.5.93
-  origversion: 8.5.93-1.94.amzn1
-  status: legacy
-  summary: Apache Servlet/JSP Engine, RI for Servlet 3.1/JSP 2.3 API
-  licenses:
-    - ASL 2.0
-  categories:
-    - System Environment/Daemons
-  vulnerable: true
-- repo: amazon_1
-  subrepo: updates
-  srcname: tomcat8
-  visiblename: tomcat8
-  version: 8.5.94
-  origversion: 8.5.94-1.95.amzn1
-  status: legacy
-  summary: Apache Servlet/JSP Engine, RI for Servlet 3.1/JSP 2.3 API
-  licenses:
-    - ASL 2.0
-  categories:
-    - System Environment/Daemons
-  vulnerable: true
-- repo: amazon_1
-  subrepo: updates
-  srcname: tomcat8
-  visiblename: tomcat8
-  version: 8.5.96
-  origversion: 8.5.96-1.96.amzn1
-  status: legacy
-  summary: Apache Servlet/JSP Engine, RI for Servlet 3.1/JSP 2.3 API
-  licenses:
-    - ASL 2.0
-  categories:
-    - System Environment/Daemons
-  vulnerable: true
-- repo: amazon_1
-  subrepo: updates
-  srcname: tomcat80
-  visiblename: tomcat80
-  version: 8.0.53
-  origversion: 8.0.53-1.80.amzn1
-  status: legacy
-  summary: Apache Servlet/JSP Engine, RI for Servlet 3.1/JSP 2.3 API
-  licenses:
-    - ASL 2.0
-  categories:
-    - System Environment/Daemons
-  vulnerable: true
+    - universe/misc
 - repo: amazon_2
   srcname: tomcat
   visiblename: tomcat
@@ -2518,7 +2094,91 @@
   srcname: tomcat
   visiblename: tomcat
   version: 7.0.76
+  origversion: 7.0.76-10.amzn2.0.15
+  status: outdated
+  summary: Apache Servlet/JSP Engine, RI for Servlet 3.0/JSP 2.2 API
+  licenses:
+    - ASL 2.0
+  categories:
+    - System Environment/Daemons
+  vulnerable: true
+- repo: amazon_2
+  srcname: tomcat
+  visiblename: tomcat
+  version: 7.0.76
+  origversion: 7.0.76-10.amzn2.0.16
+  status: outdated
+  summary: Apache Servlet/JSP Engine, RI for Servlet 3.0/JSP 2.2 API
+  licenses:
+    - ASL 2.0
+  categories:
+    - System Environment/Daemons
+  vulnerable: true
+- repo: amazon_2
+  srcname: tomcat
+  visiblename: tomcat
+  version: 7.0.76
+  origversion: 7.0.76-10.amzn2.0.17
+  status: outdated
+  summary: Apache Servlet/JSP Engine, RI for Servlet 3.0/JSP 2.2 API
+  licenses:
+    - ASL 2.0
+  categories:
+    - System Environment/Daemons
+  vulnerable: true
+- repo: amazon_2
+  srcname: tomcat
+  visiblename: tomcat
+  version: 7.0.76
+  origversion: 7.0.76-10.amzn2.0.19
+  status: outdated
+  summary: Apache Servlet/JSP Engine, RI for Servlet 3.0/JSP 2.2 API
+  licenses:
+    - ASL 2.0
+  categories:
+    - System Environment/Daemons
+  vulnerable: true
+- repo: amazon_2
+  srcname: tomcat
+  visiblename: tomcat
+  version: 7.0.76
+  origversion: 7.0.76-10.amzn2.0.2
+  status: outdated
+  summary: Apache Servlet/JSP Engine, RI for Servlet 3.0/JSP 2.2 API
+  licenses:
+    - ASL 2.0
+  categories:
+    - System Environment/Daemons
+  vulnerable: true
+- repo: amazon_2
+  srcname: tomcat
+  visiblename: tomcat
+  version: 7.0.76
   origversion: 7.0.76-10.amzn2.0.4
+  status: outdated
+  summary: Apache Servlet/JSP Engine, RI for Servlet 3.0/JSP 2.2 API
+  licenses:
+    - ASL 2.0
+  categories:
+    - System Environment/Daemons
+  vulnerable: true
+- repo: amazon_2
+  srcname: tomcat
+  visiblename: tomcat
+  version: 7.0.76
+  origversion: 7.0.76-10.amzn2.0.20
+  status: outdated
+  summary: Apache Servlet/JSP Engine, RI for Servlet 3.0/JSP 2.2 API
+  licenses:
+    - ASL 2.0
+  categories:
+    - System Environment/Daemons
+  vulnerable: true
+- repo: amazon_2
+  srcname: tomcat
+  visiblename: tomcat
+  version: 7.0.76
+  origversion: 7.0.76-10.amzn2.0.3
   status: outdated
   summary: Apache Servlet/JSP Engine, RI for Servlet 3.0/JSP 2.2 API
   licenses:
@@ -2634,6 +2294,648 @@
   categories:
     - System Environment/Daemons
   vulnerable: true
+- repo: eurolinux_8
+  subrepo: appstream
+  srcname: tomcat
+  visiblename: tomcat
+  version: 9.0.62
+  origversion: 1:9.0.62-27.el8_9.3
+  status: legacy
+  summary: Apache Servlet/JSP Engine, RI for Servlet 4.0/JSP 2.3 API
+  licenses:
+    - ASL 2.0
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: eurolinux_8
+  subrepo: appstream
+  srcname: tomcat
+  visiblename: tomcat
+  version: 9.0.62
+  origversion: 1:9.0.62-27.el8_9
+  status: legacy
+  summary: Apache Servlet/JSP Engine, RI for Servlet 4.0/JSP 2.3 API
+  licenses:
+    - ASL 2.0
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: eurolinux_8
+  subrepo: appstream
+  srcname: tomcat
+  visiblename: tomcat
+  version: 9.0.62
+  origversion: 1:9.0.62-30.el8
+  status: legacy
+  summary: Apache Servlet/JSP Engine, RI for Servlet 4.0/JSP 2.3 API
+  licenses:
+    - ASL 2.0
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: eurolinux_8
+  subrepo: appstream
+  srcname: tomcat
+  visiblename: tomcat
+  version: 9.0.62
+  origversion: 1:9.0.62-5.el8_8.2
+  status: legacy
+  summary: Apache Servlet/JSP Engine, RI for Servlet 4.0/JSP 2.3 API
+  licenses:
+    - ASL 2.0
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: eurolinux_8
+  subrepo: appstream
+  srcname: tomcat
+  visiblename: tomcat
+  version: 9.0.87
+  origversion: 1:9.0.87-1.el8_10.1
+  status: outdated
+  summary: Apache Servlet/JSP Engine, RI for Servlet 4.0/JSP 2.3 API
+  licenses:
+    - ASL 2.0
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: eurolinux_8
+  subrepo: baseos
+  srcname: tomcat
+  visiblename: tomcat
+  version: 9.0.87
+  origversion: 1:9.0.87-1.el8_10.2
+  status: outdated
+  summary: Apache Servlet/JSP Engine, RI for Servlet 4.0/JSP 2.3 API
+  licenses:
+    - ASL 2.0
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: amazon_1
+  subrepo: updates
+  srcname: tomcat8
+  visiblename: tomcat8
+  version: 8.5.89
+  origversion: 8.5.89-1.93.amzn1
+  status: legacy
+  summary: Apache Servlet/JSP Engine, RI for Servlet 3.1/JSP 2.3 API
+  licenses:
+    - ASL 2.0
+  categories:
+    - System Environment/Daemons
+  vulnerable: true
+- repo: amazon_1
+  subrepo: updates
+  srcname: tomcat8
+  visiblename: tomcat8
+  version: 8.5.93
+  origversion: 8.5.93-1.94.amzn1
+  status: legacy
+  summary: Apache Servlet/JSP Engine, RI for Servlet 3.1/JSP 2.3 API
+  licenses:
+    - ASL 2.0
+  categories:
+    - System Environment/Daemons
+  vulnerable: true
+- repo: amazon_1
+  subrepo: updates
+  srcname: tomcat8
+  visiblename: tomcat8
+  version: 8.5.94
+  origversion: 8.5.94-1.95.amzn1
+  status: legacy
+  summary: Apache Servlet/JSP Engine, RI for Servlet 3.1/JSP 2.3 API
+  licenses:
+    - ASL 2.0
+  categories:
+    - System Environment/Daemons
+  vulnerable: true
+- repo: amazon_1
+  subrepo: updates
+  srcname: tomcat8
+  visiblename: tomcat8
+  version: 8.5.96
+  origversion: 8.5.96-1.96.amzn1
+  status: legacy
+  summary: Apache Servlet/JSP Engine, RI for Servlet 3.1/JSP 2.3 API
+  licenses:
+    - ASL 2.0
+  categories:
+    - System Environment/Daemons
+  vulnerable: true
+- repo: amazon_1
+  subrepo: updates
+  srcname: tomcat8
+  visiblename: tomcat8
+  version: 8.5.99
+  origversion: 8.5.99-1.97.amzn1
+  status: outdated
+  summary: Apache Servlet/JSP Engine, RI for Servlet 3.1/JSP 2.3 API
+  licenses:
+    - ASL 2.0
+  categories:
+    - System Environment/Daemons
+  vulnerable: true
+- repo: almalinux_8
+  subrepo: AppStream
+  srcname: tomcat
+  visiblename: tomcat
+  version: 9.0.120
+  origversion: 1:9.0.120-1.el8_10
+  status: legacy
+  summary: Apache Servlet/JSP Engine, RI for Servlet 4.0/JSP 2.3 API
+  maintainers:
+    - packager@almalinux.org
+  licenses:
+    - ASL 2.0
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: almalinux_8
+  subrepo: AppStream
+  srcname: tomcat
+  visiblename: tomcat
+  version: 9.0.62
+  origversion: 1:9.0.62-30.el8
+  status: legacy
+  summary: Apache Servlet/JSP Engine, RI for Servlet 4.0/JSP 2.3 API
+  maintainers:
+    - packager@almalinux.org
+  licenses:
+    - ASL 2.0
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: almalinux_8
+  subrepo: AppStream
+  srcname: tomcat
+  visiblename: tomcat
+  version: 9.0.87
+  origversion: 1:9.0.87-1.el8_10.1.alma.1
+  status: legacy
+  summary: Apache Servlet/JSP Engine, RI for Servlet 4.0/JSP 2.3 API
+  maintainers:
+    - packager@almalinux.org
+  licenses:
+    - ASL 2.0
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: amazon_1
+  subrepo: updates
+  srcname: tomcat8
+  visiblename: tomcat8
+  version: 8.5.69
+  origversion: 8.5.69-1.88.amzn1
+  status: legacy
+  summary: Apache Servlet/JSP Engine, RI for Servlet 3.1/JSP 2.3 API
+  licenses:
+    - ASL 2.0
+  categories:
+    - System Environment/Daemons
+  vulnerable: true
+- repo: almalinux_8
+  subrepo: AppStream
+  srcname: tomcat
+  visiblename: tomcat
+  version: 9.0.87
+  origversion: 1:9.0.87-1.el8_10.2
+  status: legacy
+  summary: Apache Servlet/JSP Engine, RI for Servlet 4.0/JSP 2.3 API
+  maintainers:
+    - packager@almalinux.org
+  licenses:
+    - ASL 2.0
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: almalinux_8
+  subrepo: AppStream
+  srcname: tomcat
+  visiblename: tomcat
+  version: 9.0.87
+  origversion: 1:9.0.87-1.el8_10.3
+  status: legacy
+  summary: Apache Servlet/JSP Engine, RI for Servlet 4.0/JSP 2.3 API
+  maintainers:
+    - packager@almalinux.org
+  licenses:
+    - ASL 2.0
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: almalinux_8
+  subrepo: AppStream
+  srcname: tomcat
+  visiblename: tomcat
+  version: 9.0.87
+  origversion: 1:9.0.87-1.el8_10.4
+  status: legacy
+  summary: Apache Servlet/JSP Engine, RI for Servlet 4.0/JSP 2.3 API
+  maintainers:
+    - packager@almalinux.org
+  licenses:
+    - ASL 2.0
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: almalinux_8
+  subrepo: AppStream
+  srcname: tomcat
+  visiblename: tomcat
+  version: 9.0.87
+  origversion: 1:9.0.87-1.el8_10.6
+  status: legacy
+  summary: Apache Servlet/JSP Engine, RI for Servlet 4.0/JSP 2.3 API
+  maintainers:
+    - packager@almalinux.org
+  licenses:
+    - ASL 2.0
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: almalinux_8
+  subrepo: AppStream
+  srcname: tomcat
+  visiblename: tomcat
+  version: 9.0.87
+  origversion: 1:9.0.87-1.el8_10.7
+  status: legacy
+  summary: Apache Servlet/JSP Engine, RI for Servlet 4.0/JSP 2.3 API
+  maintainers:
+    - packager@almalinux.org
+  licenses:
+    - ASL 2.0
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: amazon_1
+  subrepo: updates
+  srcname: tomcat8
+  visiblename: tomcat8
+  version: 8.5.99
+  origversion: 8.5.99-1.98.amzn1
+  status: outdated
+  summary: Apache Servlet/JSP Engine, RI for Servlet 3.1/JSP 2.3 API
+  licenses:
+    - ASL 2.0
+  categories:
+    - System Environment/Daemons
+  vulnerable: true
+- repo: amazon_1
+  subrepo: updates
+  srcname: tomcat8
+  visiblename: tomcat8
+  version: 8.5.72
+  origversion: 8.5.72-1.89.amzn1
+  status: legacy
+  summary: Apache Servlet/JSP Engine, RI for Servlet 3.1/JSP 2.3 API
+  licenses:
+    - ASL 2.0
+  categories:
+    - System Environment/Daemons
+  vulnerable: true
+- repo: amazon_1
+  subrepo: updates
+  srcname: tomcat8
+  visiblename: tomcat8
+  version: 8.5.75
+  origversion: 8.5.75-1.90.amzn1
+  status: legacy
+  summary: Apache Servlet/JSP Engine, RI for Servlet 3.1/JSP 2.3 API
+  licenses:
+    - ASL 2.0
+  categories:
+    - System Environment/Daemons
+  vulnerable: true
+- repo: amazon_1
+  subrepo: updates
+  srcname: tomcat80
+  visiblename: tomcat80
+  version: 8.0.53
+  origversion: 8.0.53-1.80.amzn1
+  status: legacy
+  summary: Apache Servlet/JSP Engine, RI for Servlet 3.1/JSP 2.3 API
+  licenses:
+    - ASL 2.0
+  categories:
+    - System Environment/Daemons
+  vulnerable: true
+- repo: amazon_1
+  subrepo: updates
+  srcname: tomcat8
+  visiblename: tomcat8
+  version: 8.5.56
+  origversion: 8.5.56-1.84.amzn1
+  status: legacy
+  summary: Apache Servlet/JSP Engine, RI for Servlet 3.1/JSP 2.3 API
+  licenses:
+    - ASL 2.0
+  categories:
+    - System Environment/Daemons
+  vulnerable: true
+- repo: almalinux_8
+  subrepo: AppStream
+  srcname: tomcat
+  visiblename: tomcat
+  version: 9.0.87
+  origversion: 1:9.0.87-2.el8_10
+  status: legacy
+  summary: Apache Servlet/JSP Engine, RI for Servlet 4.0/JSP 2.3 API
+  maintainers:
+    - packager@almalinux.org
+  licenses:
+    - ASL 2.0
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: amazon_1
+  subrepo: updates
+  srcname: tomcat8
+  visiblename: tomcat8
+  version: 8.5.81
+  origversion: 8.5.81-1.91.amzn1
+  status: legacy
+  summary: Apache Servlet/JSP Engine, RI for Servlet 3.1/JSP 2.3 API
+  licenses:
+    - ASL 2.0
+  categories:
+    - System Environment/Daemons
+  vulnerable: true
+- repo: amazon_1
+  subrepo: updates
+  srcname: tomcat8
+  visiblename: tomcat8
+  version: 8.5.87
+  origversion: 8.5.87-1.92.amzn1
+  status: legacy
+  summary: Apache Servlet/JSP Engine, RI for Servlet 3.1/JSP 2.3 API
+  licenses:
+    - ASL 2.0
+  categories:
+    - System Environment/Daemons
+  vulnerable: true
+- repo: amazon_1
+  subrepo: main
+  srcname: tomcat8
+  visiblename: tomcat8
+  version: 8.5.29
+  origversion: 8.5.29-1.77.amzn1
+  status: legacy
+  summary: Apache Servlet/JSP Engine, RI for Servlet 3.1/JSP 2.3 API
+  licenses:
+    - ASL 2.0
+  categories:
+    - System Environment/Daemons
+  vulnerable: true
+- repo: amazon_1
+  subrepo: main
+  srcname: tomcat80
+  visiblename: tomcat80
+  version: 8.0.50
+  origversion: 8.0.50-1.79.amzn1
+  status: legacy
+  summary: Apache Servlet/JSP Engine, RI for Servlet 3.1/JSP 2.3 API
+  licenses:
+    - ASL 2.0
+  categories:
+    - System Environment/Daemons
+  vulnerable: true
+- repo: amazon_1
+  subrepo: main
+  srcname: tomcat7
+  visiblename: tomcat7
+  version: 7.0.85
+  origversion: 7.0.85-1.32.amzn1
+  status: legacy
+  summary: Apache Servlet/JSP Engine, RI for Servlet 3.0/JSP 2.2 API
+  licenses:
+    - ASL 2.0
+  categories:
+    - System Environment/Daemons
+  vulnerable: true
+- repo: amazon_1
+  subrepo: updates
+  srcname: tomcat7
+  visiblename: tomcat7
+  version: 7.0.100
+  origversion: 7.0.100-1.36.amzn1
+  status: legacy
+  summary: Apache Servlet/JSP Engine, RI for Servlet 3.0/JSP 2.2 API
+  licenses:
+    - ASL 2.0
+  categories:
+    - System Environment/Daemons
+  vulnerable: true
+- repo: amazon_1
+  subrepo: updates
+  srcname: tomcat7
+  visiblename: tomcat7
+  version: 7.0.104
+  origversion: 7.0.104-1.38.amzn1
+  status: legacy
+  summary: Apache Servlet/JSP Engine, RI for Servlet 3.0/JSP 2.2 API
+  licenses:
+    - ASL 2.0
+  categories:
+    - System Environment/Daemons
+  vulnerable: true
+- repo: amazon_1
+  subrepo: updates
+  srcname: tomcat7
+  visiblename: tomcat7
+  version: 7.0.107
+  origversion: 7.0.107-1.39.amzn1
+  status: legacy
+  summary: Apache Servlet/JSP Engine, RI for Servlet 3.0/JSP 2.2 API
+  licenses:
+    - ASL 2.0
+  categories:
+    - System Environment/Daemons
+  vulnerable: true
+- repo: amazon_1
+  subrepo: updates
+  srcname: tomcat7
+  visiblename: tomcat7
+  version: 7.0.108
+  origversion: 7.0.108-1.40.amzn1
+  status: legacy
+  summary: Apache Servlet/JSP Engine, RI for Servlet 3.0/JSP 2.2 API
+  licenses:
+    - ASL 2.0
+  categories:
+    - System Environment/Daemons
+  vulnerable: true
+- repo: amazon_1
+  subrepo: updates
+  srcname: tomcat7
+  visiblename: tomcat7
+  version: 7.0.109
+  origversion: 7.0.109-1.41.amzn1
+  status: legacy
+  summary: Apache Servlet/JSP Engine, RI for Servlet 3.0/JSP 2.2 API
+  licenses:
+    - ASL 2.0
+  categories:
+    - System Environment/Daemons
+  vulnerable: true
+- repo: amazon_1
+  subrepo: updates
+  srcname: tomcat7
+  visiblename: tomcat7
+  version: 7.0.109
+  origversion: 7.0.109-1.42.amzn1
+  status: legacy
+  summary: Apache Servlet/JSP Engine, RI for Servlet 3.0/JSP 2.2 API
+  licenses:
+    - ASL 2.0
+  categories:
+    - System Environment/Daemons
+  vulnerable: true
+- repo: amazon_1
+  subrepo: updates
+  srcname: tomcat7
+  visiblename: tomcat7
+  version: 7.0.90
+  origversion: 7.0.90-1.33.amzn1
+  status: legacy
+  summary: Apache Servlet/JSP Engine, RI for Servlet 3.0/JSP 2.2 API
+  licenses:
+    - ASL 2.0
+  categories:
+    - System Environment/Daemons
+  vulnerable: true
+- repo: amazon_1
+  subrepo: updates
+  srcname: tomcat7
+  visiblename: tomcat7
+  version: 7.0.91
+  origversion: 7.0.91-1.34.amzn1
+  status: legacy
+  summary: Apache Servlet/JSP Engine, RI for Servlet 3.0/JSP 2.2 API
+  licenses:
+    - ASL 2.0
+  categories:
+    - System Environment/Daemons
+  vulnerable: true
+- repo: amazon_1
+  subrepo: updates
+  srcname: tomcat7
+  visiblename: tomcat7
+  version: 7.0.94
+  origversion: 7.0.94-1.35.amzn1
+  status: legacy
+  summary: Apache Servlet/JSP Engine, RI for Servlet 3.0/JSP 2.2 API
+  licenses:
+    - ASL 2.0
+  categories:
+    - System Environment/Daemons
+  vulnerable: true
+- repo: amazon_1
+  subrepo: updates
+  srcname: tomcat8
+  visiblename: tomcat8
+  version: 8.5.32
+  origversion: 8.5.32-1.78.amzn1
+  status: legacy
+  summary: Apache Servlet/JSP Engine, RI for Servlet 3.1/JSP 2.3 API
+  licenses:
+    - ASL 2.0
+  categories:
+    - System Environment/Daemons
+  vulnerable: true
+- repo: amazon_1
+  subrepo: updates
+  srcname: tomcat8
+  visiblename: tomcat8
+  version: 8.5.40
+  origversion: 8.5.40-1.79.amzn1
+  status: legacy
+  summary: Apache Servlet/JSP Engine, RI for Servlet 3.1/JSP 2.3 API
+  licenses:
+    - ASL 2.0
+  categories:
+    - System Environment/Daemons
+  vulnerable: true
+- repo: amazon_1
+  subrepo: updates
+  srcname: tomcat8
+  visiblename: tomcat8
+  version: 8.5.42
+  origversion: 8.5.42-1.80.amzn1
+  status: legacy
+  summary: Apache Servlet/JSP Engine, RI for Servlet 3.1/JSP 2.3 API
+  licenses:
+    - ASL 2.0
+  categories:
+    - System Environment/Daemons
+  vulnerable: true
+- repo: amazon_1
+  subrepo: updates
+  srcname: tomcat8
+  visiblename: tomcat8
+  version: 8.5.50
+  origversion: 8.5.50-1.82.amzn1
+  status: legacy
+  summary: Apache Servlet/JSP Engine, RI for Servlet 3.1/JSP 2.3 API
+  licenses:
+    - ASL 2.0
+  categories:
+    - System Environment/Daemons
+  vulnerable: true
+- repo: amazon_1
+  subrepo: updates
+  srcname: tomcat8
+  visiblename: tomcat8
+  version: 8.5.51
+  origversion: 8.5.51-1.83.amzn1
+  status: legacy
+  summary: Apache Servlet/JSP Engine, RI for Servlet 3.1/JSP 2.3 API
+  licenses:
+    - ASL 2.0
+  categories:
+    - System Environment/Daemons
+  vulnerable: true
+- repo: amazon_1
+  subrepo: updates
+  srcname: tomcat8
+  visiblename: tomcat8
+  version: 8.5.57
+  origversion: 8.5.57-1.85.amzn1
+  status: legacy
+  summary: Apache Servlet/JSP Engine, RI for Servlet 3.1/JSP 2.3 API
+  licenses:
+    - ASL 2.0
+  categories:
+    - System Environment/Daemons
+  vulnerable: true
+- repo: amazon_1
+  subrepo: updates
+  srcname: tomcat8
+  visiblename: tomcat8
+  version: 8.5.60
+  origversion: 8.5.60-1.86.amzn1
+  status: legacy
+  summary: Apache Servlet/JSP Engine, RI for Servlet 3.1/JSP 2.3 API
+  licenses:
+    - ASL 2.0
+  categories:
+    - System Environment/Daemons
+  vulnerable: true
+- repo: amazon_1
+  subrepo: updates
+  srcname: tomcat8
+  visiblename: tomcat8
+  version: 8.5.63
+  origversion: 8.5.63-1.87.amzn1
+  status: legacy
+  summary: Apache Servlet/JSP Engine, RI for Servlet 3.1/JSP 2.3 API
+  licenses:
+    - ASL 2.0
+  categories:
+    - System Environment/Daemons
+  vulnerable: true
 - repo: apertis_v2023
   subrepo: v2023/sdk
   srcname: tomcat9
@@ -2740,18 +3042,6 @@
   licenses:
     - Apache
   vulnerable: true
-- repo: nix_stable_24_11
-  srcname: tomcat
-  visiblename: apache-tomcat
-  version: 11.0.8
-  origversion: null
-  status: outdated
-  summary: Implementation of the Java Servlet and JavaServer Pages technologies
-  maintainers:
-    - anthony@roussel.dev
-  licenses:
-    - Apache-2.0
-  vulnerable: true
 - repo: centos_7
   subrepo: os
   srcname: tomcat
@@ -2823,6 +3113,18 @@
   categories:
     - Unspecified
   vulnerable: true
+- repo: nix_stable_24_05
+  srcname: tomcat10
+  visiblename: apache-tomcat
+  version: 10.1.23
+  origversion: null
+  status: outdated
+  summary: An implementation of the Java Servlet and JavaServer Pages technologies
+  maintainers:
+    - anthony@roussel.dev
+  licenses:
+    - Apache-2.0
+  vulnerable: true
 - repo: centos_stream_8
   subrepo: AppStream
   srcname: tomcat
@@ -2830,30 +3132,6 @@
   version: 9.0.62
   origversion: 1:9.0.62-30.el8
   status: outdated
-  summary: Apache Servlet/JSP Engine, RI for Servlet 4.0/JSP 2.3 API
-  maintainers:
-    - builder@centos.org
-  licenses:
-    - ASL 2.0
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: centos_stream_9
-  subrepo: AppStream
-  srcname: tomcat
-  binnames:
-    - tomcat
-    - tomcat-admin-webapps
-    - tomcat-docs-webapp
-    - tomcat-jsp-2.3-api
-    - tomcat-lib
-    - tomcat-servlet-4.0-api
-    - tomcat-el-3.0-api
-    - tomcat-webapps
-  visiblename: tomcat
-  version: 9.0.110
-  origversion: 1:9.0.110-3.el9
-  status: legacy
   summary: Apache Servlet/JSP Engine, RI for Servlet 4.0/JSP 2.3 API
   maintainers:
     - builder@centos.org
@@ -2948,32 +3226,8 @@
     - tomcat-webapps
   visiblename: tomcat
   version: 10.1.49
-  origversion: 1:10.1.49-2.el10
-  status: outdated
-  summary: Apache Servlet/JSP Engine, RI for Servlet 6.0/JSP 3.1 API
-  maintainers:
-    - builder@centos.org
-  licenses:
-    - Apache-2.0
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: centos_stream_10
-  subrepo: AppStream
-  srcname: tomcat
-  binnames:
-    - tomcat
-    - tomcat-admin-webapps
-    - tomcat-docs-webapp
-    - tomcat-jsp-3.1-api
-    - tomcat-lib
-    - tomcat-servlet-6.0-api
-    - tomcat-el-5.0-api
-    - tomcat-webapps
-  visiblename: tomcat
-  version: 10.1.49
   origversion: 1:10.1.49-3.el10
-  status: outdated
+  status: legacy
   summary: Apache Servlet/JSP Engine, RI for Servlet 6.0/JSP 3.1 API
   maintainers:
     - builder@centos.org
@@ -2997,7 +3251,7 @@
   visiblename: tomcat
   version: 10.1.49
   origversion: 1:10.1.49-4.el10
-  status: outdated
+  status: legacy
   summary: Apache Servlet/JSP Engine, RI for Servlet 6.0/JSP 3.1 API
   maintainers:
     - builder@centos.org
@@ -3021,7 +3275,7 @@
   visiblename: tomcat
   version: 10.1.49
   origversion: 1:10.1.49-5.el10
-  status: outdated
+  status: legacy
   summary: Apache Servlet/JSP Engine, RI for Servlet 6.0/JSP 3.1 API
   maintainers:
     - builder@centos.org
@@ -3045,10 +3299,32 @@
   visiblename: tomcat
   version: 10.1.49
   origversion: 1:10.1.49-7.el10
-  status: outdated
+  status: legacy
   summary: Apache Servlet/JSP Engine, RI for Servlet 6.0/JSP 3.1 API
   licenses:
     - Apache-2.0
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: eurolinux_9
+  subrepo: appstream
+  srcname: tomcat
+  binnames:
+    - tomcat
+    - tomcat-admin-webapps
+    - tomcat-docs-webapp
+    - tomcat-jsp-2.3-api
+    - tomcat-lib
+    - tomcat-servlet-4.0-api
+    - tomcat-el-3.0-api
+    - tomcat-webapps
+  visiblename: tomcat
+  version: 9.0.62
+  origversion: 1:9.0.62-11.el9
+  status: legacy
+  summary: Apache Servlet/JSP Engine, RI for Servlet 4.0/JSP 2.3 API
+  licenses:
+    - ASL 2.0
   categories:
     - Unspecified
   vulnerable: true
@@ -3171,29 +3447,6 @@
     - Unspecified
   vulnerable: true
 - repo: debian_11
-  subrepo: bullseye-security/main
-  srcname: tomcat9
-  binnames:
-    - tomcat9-common
-    - tomcat9
-    - tomcat9-user
-    - libtomcat9-java
-    - libtomcat9-embed-java
-    - tomcat9-admin
-    - tomcat9-examples
-    - tomcat9-docs
-  visiblename: tomcat9
-  version: 9.0.118
-  origversion: 9.0.118-0+deb11u1
-  status: outdated
-  maintainers:
-    - pkg-java-maintainers@lists.alioth.debian.org
-    - ebourg@apache.org
-    - tmancill@debian.org
-  categories:
-    - misc
-  vulnerable: true
-- repo: debian_11
   subrepo: bullseye/main
   srcname: tomcat9
   binnames:
@@ -3209,6 +3462,29 @@
   version: 9.0.43
   origversion: 9.0.43-2~deb11u10
   status: legacy
+  maintainers:
+    - pkg-java-maintainers@lists.alioth.debian.org
+    - ebourg@apache.org
+    - tmancill@debian.org
+  categories:
+    - misc
+  vulnerable: true
+- repo: debian_11
+  subrepo: bullseye-security/main
+  srcname: tomcat9
+  binnames:
+    - tomcat9-common
+    - tomcat9
+    - tomcat9-user
+    - libtomcat9-java
+    - libtomcat9-embed-java
+    - tomcat9-admin
+    - tomcat9-examples
+    - tomcat9-docs
+  visiblename: tomcat9
+  version: 9.0.118
+  origversion: 9.0.118-0+deb11u1
+  status: outdated
   maintainers:
     - pkg-java-maintainers@lists.alioth.debian.org
     - ebourg@apache.org
@@ -3320,18 +3596,6 @@
   categories:
     - misc
   vulnerable: true
-- repo: nix_stable_26_05
-  srcname: tomcat
-  visiblename: apache-tomcat
-  version: 11.0.24
-  origversion: null
-  status: outdated
-  summary: Implementation of the Java Servlet and JavaServer Pages technologies
-  maintainers:
-    - anthony@roussel.dev
-  licenses:
-    - Apache-2.0
-  vulnerable: true
 - repo: debian_13
   subrepo: trixie-security/main
   srcname: tomcat11
@@ -3356,29 +3620,17 @@
   categories:
     - misc
   vulnerable: true
-- repo: debian_14
-  subrepo: forky/main
-  srcname: tomcat11
-  binnames:
-    - tomcat11-common
-    - tomcat11
-    - tomcat11-user
-    - libtomcat11-java
-    - libtomcat11-embed-java
-    - tomcat11-admin
-    - tomcat11-examples
-    - tomcat11-docs
-  visiblename: tomcat11
-  version: 11.0.24
-  origversion: 11.0.24-1
-  status: outdated
-  maintainers:
-    - pkg-java-maintainers@lists.alioth.debian.org
-    - apo@debian.org
-    - ebourg@apache.org
-    - tmancill@debian.org
+- repo: npackd_stable
+  srcname: org.apache.tomcat.Tomcat
+  binname: org.apache.tomcat.Tomcat
+  visiblename: Tomcat
+  version: 7.0.22
+  origversion: null
+  status: legacy
+  licenses:
+    - Apache License 2.0
   categories:
-    - misc
+    - Development
   vulnerable: true
 - repo: deepin_23
   subrepo: main
@@ -3495,124 +3747,12 @@
   categories:
     - misc
   vulnerable: true
-- repo: nix_stable_25_05
-  srcname: tomcat10
-  visiblename: apache-tomcat
-  version: 10.1.48
-  origversion: null
-  status: outdated
-  summary: Implementation of the Java Servlet and JavaServer Pages technologies
-  maintainers:
-    - anthony@roussel.dev
-  licenses:
-    - Apache-2.0
-  vulnerable: true
 - repo: eurolinux_8
   subrepo: appstream
   srcname: tomcat
   visiblename: tomcat
   version: 9.0.62
   origversion: 1:9.0.62-27.el8_9.2
-  status: legacy
-  summary: Apache Servlet/JSP Engine, RI for Servlet 4.0/JSP 2.3 API
-  licenses:
-    - ASL 2.0
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: eurolinux_8
-  subrepo: appstream
-  srcname: tomcat
-  visiblename: tomcat
-  version: 9.0.62
-  origversion: 1:9.0.62-27.el8_9.3
-  status: legacy
-  summary: Apache Servlet/JSP Engine, RI for Servlet 4.0/JSP 2.3 API
-  licenses:
-    - ASL 2.0
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: eurolinux_8
-  subrepo: appstream
-  srcname: tomcat
-  visiblename: tomcat
-  version: 9.0.62
-  origversion: 1:9.0.62-27.el8_9
-  status: legacy
-  summary: Apache Servlet/JSP Engine, RI for Servlet 4.0/JSP 2.3 API
-  licenses:
-    - ASL 2.0
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: eurolinux_8
-  subrepo: appstream
-  srcname: tomcat
-  visiblename: tomcat
-  version: 9.0.62
-  origversion: 1:9.0.62-30.el8
-  status: legacy
-  summary: Apache Servlet/JSP Engine, RI for Servlet 4.0/JSP 2.3 API
-  licenses:
-    - ASL 2.0
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: eurolinux_8
-  subrepo: appstream
-  srcname: tomcat
-  visiblename: tomcat
-  version: 9.0.62
-  origversion: 1:9.0.62-5.el8_8.2
-  status: legacy
-  summary: Apache Servlet/JSP Engine, RI for Servlet 4.0/JSP 2.3 API
-  licenses:
-    - ASL 2.0
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: eurolinux_8
-  subrepo: appstream
-  srcname: tomcat
-  visiblename: tomcat
-  version: 9.0.87
-  origversion: 1:9.0.87-1.el8_10.1
-  status: outdated
-  summary: Apache Servlet/JSP Engine, RI for Servlet 4.0/JSP 2.3 API
-  licenses:
-    - ASL 2.0
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: eurolinux_8
-  subrepo: baseos
-  srcname: tomcat
-  visiblename: tomcat
-  version: 9.0.87
-  origversion: 1:9.0.87-1.el8_10.2
-  status: outdated
-  summary: Apache Servlet/JSP Engine, RI for Servlet 4.0/JSP 2.3 API
-  licenses:
-    - ASL 2.0
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: eurolinux_9
-  subrepo: appstream
-  srcname: tomcat
-  binnames:
-    - tomcat
-    - tomcat-admin-webapps
-    - tomcat-docs-webapp
-    - tomcat-jsp-2.3-api
-    - tomcat-lib
-    - tomcat-servlet-4.0-api
-    - tomcat-el-3.0-api
-    - tomcat-webapps
-  visiblename: tomcat
-  version: 9.0.62
-  origversion: 1:9.0.62-11.el9
   status: legacy
   summary: Apache Servlet/JSP Engine, RI for Servlet 4.0/JSP 2.3 API
   licenses:
@@ -3821,50 +3961,6 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: fedora_39
-  subrepo: release
-  srcname: tomcat
-  binnames:
-    - tomcat
-    - tomcat-admin-webapps
-    - tomcat-docs-webapp
-    - tomcat-jsp-2.3-api
-    - tomcat-lib
-    - tomcat-servlet-4.0-api
-    - tomcat-el-3.0-api
-    - tomcat-webapps
-  visiblename: tomcat
-  version: 9.0.78
-  origversion: 1:9.0.78-3.fc39
-  status: legacy
-  summary: Apache Servlet/JSP Engine, RI for Servlet 4.0/JSP 2.3 API
-  licenses:
-    - ASL 2.0
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: fedora_39
-  subrepo: updates
-  srcname: tomcat
-  binnames:
-    - tomcat
-    - tomcat-admin-webapps
-    - tomcat-docs-webapp
-    - tomcat-jsp-2.3-api
-    - tomcat-lib
-    - tomcat-servlet-4.0-api
-    - tomcat-el-3.0-api
-    - tomcat-webapps
-  visiblename: tomcat
-  version: 9.0.96
-  origversion: 1:9.0.96-1.fc39
-  status: outdated
-  summary: Apache Servlet/JSP Engine, RI for Servlet 4.0/JSP 2.3 API
-  licenses:
-    - ASL 2.0
-  categories:
-    - Unspecified
-  vulnerable: true
 - repo: fedora_40
   subrepo: release
   srcname: tomcat
@@ -3975,18 +4071,6 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: nix_stable_24_11
-  srcname: tomcat10
-  visiblename: apache-tomcat
-  version: 10.1.42
-  origversion: null
-  status: outdated
-  summary: Implementation of the Java Servlet and JavaServer Pages technologies
-  maintainers:
-    - anthony@roussel.dev
-  licenses:
-    - Apache-2.0
-  vulnerable: true
 - repo: fedora_42
   subrepo: updates
   srcname: tomcat
@@ -4090,29 +4174,19 @@
     Java Servlet, JavaServer Pages, Java Expression Language and Java
     WebSocket
   vulnerable: true
-- repo: kali_rolling
-  subrepo: main
-  srcname: tomcat11
-  binnames:
-    - tomcat11-common
-    - tomcat11
-    - tomcat11-user
-    - libtomcat11-java
-    - libtomcat11-embed-java
-    - tomcat11-admin
-    - tomcat11-examples
-    - tomcat11-docs
-  visiblename: tomcat11
-  version: 11.0.24
-  origversion: 11.0.24-1
+- repo: liguros_stable
+  srcname: dev-java/tomcat-servlet-api
+  visiblename: dev-java/tomcat-servlet-api
+  version: 4.1.40
+  origversion: 4.1.40-r1
   status: outdated
+  summary: Tomcat's Servlet API 2.3/JSP API 1.2 implementation
   maintainers:
-    - pkg-java-maintainers@lists.alioth.debian.org
-    - apo@debian.org
-    - ebourg@apache.org
-    - tmancill@debian.org
+    - java@gentoo.org
+  licenses:
+    - Apache-2.0
   categories:
-    - misc
+    - dev-java
   vulnerable: true
 - repo: liguros_stable
   srcname: www-servers/tomcat
@@ -4156,19 +4230,17 @@
   categories:
     - www-servers
   vulnerable: true
-- repo: liguros_stable
-  srcname: dev-java/tomcat-servlet-api
-  visiblename: dev-java/tomcat-servlet-api
-  version: 4.1.40
-  origversion: 4.1.40-r1
+- repo: nix_stable_25_11
+  srcname: tomcat
+  visiblename: apache-tomcat
+  version: 11.0.18
+  origversion: null
   status: outdated
-  summary: Tomcat's Servlet API 2.3/JSP API 1.2 implementation
+  summary: Implementation of the Java Servlet and JavaServer Pages technologies
   maintainers:
-    - java@gentoo.org
+    - anthony@roussel.dev
   licenses:
     - Apache-2.0
-  categories:
-    - dev-java
   vulnerable: true
 - repo: liguros_develop
   srcname: dev-java/tomcat-servlet-api
@@ -4183,6 +4255,18 @@
     - Apache-2.0
   categories:
     - dev-java
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.apache.tomcat.Tomcat
+  binname: org.apache.tomcat.Tomcat
+  visiblename: Tomcat
+  version: 7.0.29
+  origversion: null
+  status: legacy
+  licenses:
+    - Apache License 2.0
+  categories:
+    - Development
   vulnerable: true
 - repo: mageia_10
   subrepo: core/release
@@ -4229,9 +4313,9 @@
     - Development/Java
   vulnerable: true
 - repo: nix_stable_24_05
-  srcname: tomcat10
+  srcname: tomcat9
   visiblename: apache-tomcat
-  version: 10.1.23
+  version: 9.0.88
   origversion: null
   status: outdated
   summary: An implementation of the Java Servlet and JavaServer Pages technologies
@@ -4240,13 +4324,25 @@
   licenses:
     - Apache-2.0
   vulnerable: true
-- repo: nix_stable_24_05
-  srcname: tomcat9
+- repo: nix_stable_24_11
+  srcname: tomcat
   visiblename: apache-tomcat
-  version: 9.0.88
+  version: 11.0.8
   origversion: null
   status: outdated
-  summary: An implementation of the Java Servlet and JavaServer Pages technologies
+  summary: Implementation of the Java Servlet and JavaServer Pages technologies
+  maintainers:
+    - anthony@roussel.dev
+  licenses:
+    - Apache-2.0
+  vulnerable: true
+- repo: nix_stable_24_11
+  srcname: tomcat10
+  visiblename: apache-tomcat
+  version: 10.1.42
+  origversion: null
+  status: outdated
+  summary: Implementation of the Java Servlet and JavaServer Pages technologies
   maintainers:
     - anthony@roussel.dev
   licenses:
@@ -4276,10 +4372,10 @@
   licenses:
     - Apache-2.0
   vulnerable: true
-- repo: nix_stable_25_11
-  srcname: tomcat
+- repo: nix_stable_25_05
+  srcname: tomcat10
   visiblename: apache-tomcat
-  version: 11.0.18
+  version: 10.1.48
   origversion: null
   status: outdated
   summary: Implementation of the Java Servlet and JavaServer Pages technologies
@@ -4304,6 +4400,18 @@
   srcname: tomcat9
   visiblename: apache-tomcat
   version: 9.0.117
+  origversion: null
+  status: outdated
+  summary: Implementation of the Java Servlet and JavaServer Pages technologies
+  maintainers:
+    - anthony@roussel.dev
+  licenses:
+    - Apache-2.0
+  vulnerable: true
+- repo: nix_stable_26_05
+  srcname: tomcat
+  visiblename: apache-tomcat
+  version: 11.0.24
   origversion: null
   status: outdated
   summary: Implementation of the Java Servlet and JavaServer Pages technologies
@@ -4340,7 +4448,7 @@
   srcname: org.apache.tomcat.Tomcat
   binname: org.apache.tomcat.Tomcat
   visiblename: Tomcat
-  version: 7.0.34
+  version: 7.0.14
   origversion: null
   status: legacy
   licenses:
@@ -4412,18 +4520,6 @@
   srcname: org.apache.tomcat.Tomcat
   binname: org.apache.tomcat.Tomcat
   visiblename: Tomcat
-  version: 7.0.14
-  origversion: null
-  status: legacy
-  licenses:
-    - Apache License 2.0
-  categories:
-    - Development
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.apache.tomcat.Tomcat
-  binname: org.apache.tomcat.Tomcat
-  visiblename: Tomcat
   version: 7.0.16
   origversion: null
   status: legacy
@@ -4460,18 +4556,6 @@
   srcname: org.apache.tomcat.Tomcat
   binname: org.apache.tomcat.Tomcat
   visiblename: Tomcat
-  version: 7.0.22
-  origversion: null
-  status: legacy
-  licenses:
-    - Apache License 2.0
-  categories:
-    - Development
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.apache.tomcat.Tomcat
-  binname: org.apache.tomcat.Tomcat
-  visiblename: Tomcat
   version: 7.0.26
   origversion: null
   status: legacy
@@ -4496,18 +4580,6 @@
   srcname: org.apache.tomcat.Tomcat
   binname: org.apache.tomcat.Tomcat
   visiblename: Tomcat
-  version: 7.0.29
-  origversion: null
-  status: legacy
-  licenses:
-    - Apache License 2.0
-  categories:
-    - Development
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.apache.tomcat.Tomcat
-  binname: org.apache.tomcat.Tomcat
-  visiblename: Tomcat
   version: 7.0.30
   origversion: null
   status: legacy
@@ -4521,6 +4593,18 @@
   binname: org.apache.tomcat.Tomcat
   visiblename: Tomcat
   version: 7.0.33
+  origversion: null
+  status: legacy
+  licenses:
+    - Apache License 2.0
+  categories:
+    - Development
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.apache.tomcat.Tomcat
+  binname: org.apache.tomcat.Tomcat
+  visiblename: Tomcat
+  version: 7.0.34
   origversion: null
   status: legacy
   licenses:
@@ -6280,21 +6364,17 @@
   categories:
     - Development
   vulnerable: true
-- repo: openeuler_24_03_lts_sp1
-  srcname: tomcat
-  binnames:
-    - tomcat
-    - tomcat-jsvc
-    - tomcat-help
-  visiblename: tomcat
-  version: 9.0.96
-  origversion: 1:9.0.96-4.oe2403sp1
-  status: outdated
-  summary: Apache Servlet/JSP Engine, RI for Servlet 4.0/JSP 2.3 API
-  licenses:
-    - Apache-2.0
+- repo: openindiana
+  subrepo: hipster
+  srcname: apache-tomcat
+  binname: web/java-servlet/tomcat-11
+  visiblename: apache-tomcat
+  version: 11.0.22
+  origversion: null
+  status: legacy
+  summary: Tomcat 11 Servlet/JSP Container
   categories:
-    - Unspecified
+    - Web Services/Application and Web Servers
   vulnerable: true
 - repo: openeuler_20_03_lts_sp3
   srcname: tomcat
@@ -6313,22 +6393,6 @@
   visiblename: tomcat
   version: 9.0.10
   origversion: 1:9.0.10-30.oe2003sp4
-  status: outdated
-  summary: Implementation of the Java Servlet, JavaServer Pages, Java Expression Language and Java WebSocket technologies
-  licenses:
-    - ASL 2.0
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: openeuler_22_03_lts_sp1
-  srcname: tomcat
-  binnames:
-    - tomcat
-    - tomcat-jsvc
-    - tomcat-help
-  visiblename: tomcat
-  version: 9.0.10
-  origversion: 1:9.0.10-28.oe2203sp1
   status: outdated
   summary: Implementation of the Java Servlet, JavaServer Pages, Java Expression Language and Java WebSocket technologies
   licenses:
@@ -6381,6 +6445,22 @@
   summary: Implementation of the Java Servlet, JavaServer Pages, Java Expression Language and Java WebSocket technologies
   licenses:
     - ASL 2.0
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: openeuler_24_03_lts_sp1
+  srcname: tomcat
+  binnames:
+    - tomcat
+    - tomcat-jsvc
+    - tomcat-help
+  visiblename: tomcat
+  version: 9.0.96
+  origversion: 1:9.0.96-4.oe2403sp1
+  status: outdated
+  summary: Apache Servlet/JSP Engine, RI for Servlet 4.0/JSP 2.3 API
+  licenses:
+    - Apache-2.0
   categories:
     - Unspecified
   vulnerable: true
@@ -6452,17 +6532,21 @@
   categories:
     - Web Services/Application and Web Servers
   vulnerable: true
-- repo: openindiana
-  subrepo: hipster
-  srcname: apache-tomcat
-  binname: web/java-servlet/tomcat-11
-  visiblename: apache-tomcat
-  version: 11.0.22
-  origversion: null
-  status: legacy
-  summary: Tomcat 11 Servlet/JSP Container
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: tomcat9
+  binnames:
+    - libtomcat9-java
+  visiblename: tomcat9
+  version: 9.0.95
+  origversion: 9.0.95-1
+  status: outdated
+  maintainers:
+    - pkg-java-maintainers@lists.alioth.debian.org
+    - ebourg@apache.org
+    - tmancill@debian.org
   categories:
-    - Web Services/Application and Web Servers
+    - java
   vulnerable: true
 - repo: openindiana
   subrepo: hipster
@@ -6814,43 +6898,6 @@
     - Productivity/Networking/Web/Servers
   vulnerable: true
 - repo: opensuse_leap_15_6
-  subrepo: main/oss
-  srcname: tomcat
-  visiblename: tomcat
-  version: 9.0.87
-  origversion: 9.0.87-150200.65.1
-  status: legacy
-  summary: Apache Servlet/JSP/EL Engine, RI for Servlet 4.0/JSP 2.3/EL 3.0 API
-  licenses:
-    - Apache-2.0
-  categories:
-    - Productivity/Networking/Web/Servers
-  vulnerable: true
-- repo: spack
-  srcname: tomcat
-  visiblename: tomcat
-  version: 11.0.0
-  origversion: null
-  status: outdated
-  maintainers:
-    - fallback-mnt-spack@repology
-  licenses:
-    - Apache-2.0
-  vulnerable: true
-- repo: opensuse_leap_15_6
-  subrepo: main/oss
-  srcname: tomcat10
-  visiblename: tomcat10
-  version: 10.1.20
-  origversion: 10.1.20-150200.5.22.2
-  status: legacy
-  summary: Apache Servlet/JSP/EL Engine, RI for Servlet 6.0/JSP 3.1/EL 5.0 API
-  licenses:
-    - Apache-2.0
-  categories:
-    - Productivity/Networking/Web/Servers
-  vulnerable: true
-- repo: opensuse_leap_15_6
   subrepo: updates/sle
   srcname: tomcat
   visiblename: tomcat
@@ -7188,41 +7235,31 @@
   categories:
     - Productivity/Networking/Web/Servers
   vulnerable: true
-- repo: pkgsrc_2026_3
-  srcname: www/apache-tomcat8
-  binname: apache-tomcat
-  visiblename: www/apache-tomcat8
-  version: 8.0.53
-  origversion: 8.0.53nb1
+- repo: opensuse_leap_15_6
+  subrepo: main/oss
+  srcname: tomcat
+  visiblename: tomcat
+  version: 9.0.87
+  origversion: 9.0.87-150200.65.1
   status: legacy
-  summary: Implementation of Java Servlet and JavaServer Pages technologies
-  maintainers:
-    - pkgsrc-users@netbsd.org
+  summary: Apache Servlet/JSP/EL Engine, RI for Servlet 4.0/JSP 2.3/EL 3.0 API
+  licenses:
+    - Apache-2.0
   categories:
-    - www
+    - Productivity/Networking/Web/Servers
   vulnerable: true
-- repo: pardus_21
-  subrepo: updates/main
-  srcname: tomcat9
-  binnames:
-    - tomcat9-common
-    - tomcat9
-    - tomcat9-user
-    - libtomcat9-java
-    - libtomcat9-embed-java
-    - tomcat9-admin
-    - tomcat9-examples
-    - tomcat9-docs
-  visiblename: tomcat9
-  version: 9.0.118
-  origversion: 9.0.118-0+deb11u1
-  status: outdated
-  maintainers:
-    - pkg-java-maintainers@lists.alioth.debian.org
-    - ebourg@apache.org
-    - tmancill@debian.org
+- repo: opensuse_leap_15_6
+  subrepo: main/oss
+  srcname: tomcat10
+  visiblename: tomcat10
+  version: 10.1.20
+  origversion: 10.1.20-150200.5.22.2
+  status: legacy
+  summary: Apache Servlet/JSP/EL Engine, RI for Servlet 6.0/JSP 3.1/EL 5.0 API
+  licenses:
+    - Apache-2.0
   categories:
-    - misc
+    - Productivity/Networking/Web/Servers
   vulnerable: true
 - repo: pardus_21
   subrepo: main
@@ -7247,393 +7284,381 @@
   categories:
     - misc
   vulnerable: true
-- repo: parrot
-  subrepo: parrot/main
-  srcname: tomcat11
-  binnames:
-    - tomcat11-common
-    - tomcat11
-    - tomcat11-user
-    - libtomcat11-java
-    - libtomcat11-embed-java
-    - tomcat11-admin
-    - tomcat11-examples
-    - tomcat11-docs
-  visiblename: tomcat11
-  version: 11.0.22
-  origversion: 11.0.22-1~deb13u1
-  status: outdated
-  maintainers:
-    - pkg-java-maintainers@lists.alioth.debian.org
-    - apo@debian.org
-    - ebourg@apache.org
-    - tmancill@debian.org
-  categories:
-    - misc
-  vulnerable: true
-- repo: parrot
-  subrepo: parrot/main
+- repo: pardus_21
+  subrepo: updates/main
   srcname: tomcat9
   binnames:
-    - libtomcat9-java
-  visiblename: tomcat9
-  version: 9.0.95
-  origversion: 9.0.95-1
-  status: outdated
-  maintainers:
-    - pkg-java-maintainers@lists.alioth.debian.org
-    - ebourg@apache.org
-    - tmancill@debian.org
-  categories:
-    - misc
-  vulnerable: true
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: tomcat11
-  binnames:
-    - tomcat11-common
-    - tomcat11
-    - tomcat11-user
-    - libtomcat11-java
-    - libtomcat11-embed-java
-    - tomcat11-admin
-    - tomcat11-examples
-    - tomcat11-docs
-  visiblename: tomcat11
-  version: 11.0.22
-  origversion: 11.0.22-1~deb13u1
-  status: outdated
-  maintainers:
-    - pkg-java-maintainers@lists.alioth.debian.org
-    - apo@debian.org
-    - ebourg@apache.org
-    - tmancill@debian.org
-  categories:
-    - misc
-  vulnerable: true
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: tomcat9
-  binnames:
-    - libtomcat9-java
-  visiblename: tomcat9
-  version: 9.0.95
-  origversion: 9.0.95-1
-  status: outdated
-  maintainers:
-    - pkg-java-maintainers@lists.alioth.debian.org
-    - ebourg@apache.org
-    - tmancill@debian.org
-  categories:
-    - misc
-  vulnerable: true
-- repo: pkgsrc_2026_2
-  srcname: www/apache-tomcat10
-  binname: apache-tomcat
-  visiblename: www/apache-tomcat10
-  version: 10.1.26
-  origversion: null
-  status: outdated
-  summary: Implementation of Java Servlet and JavaServer Pages technologies
-  maintainers:
-    - ryoon@netbsd.org
-  categories:
-    - www
-  vulnerable: true
-- repo: pkgsrc_2026_2
-  srcname: www/apache-tomcat55
-  binname: apache-tomcat
-  visiblename: www/apache-tomcat55
-  version: 5.5.36
-  origversion: null
-  status: legacy
-  summary: The Apache Project's Java Servlet 2.4 and JSP 2.0 server
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - www
-  vulnerable: true
-- repo: pkgsrc_2026_2
-  srcname: www/apache-tomcat6
-  binname: apache-tomcat
-  visiblename: www/apache-tomcat6
-  version: 6.0.53
-  origversion: null
-  status: legacy
-  summary: Implementation of Java Servlet and JavaServer Pages technologies
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - www
-  vulnerable: true
-- repo: pkgsrc_2026_2
-  srcname: www/apache-tomcat7
-  binname: apache-tomcat
-  visiblename: www/apache-tomcat7
-  version: 7.0.109
-  origversion: null
-  status: legacy
-  summary: Implementation of Java Servlet and JavaServer Pages technologies
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - www
-  vulnerable: true
-- repo: pkgsrc_2026_2
-  srcname: www/apache-tomcat8
-  binname: apache-tomcat
-  visiblename: www/apache-tomcat8
-  version: 8.0.53
-  origversion: 8.0.53nb1
-  status: legacy
-  summary: Implementation of Java Servlet and JavaServer Pages technologies
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - www
-  vulnerable: true
-- repo: pkgsrc_2026_2
-  srcname: www/apache-tomcat85
-  binname: apache-tomcat
-  visiblename: www/apache-tomcat85
-  version: 8.5.100
-  origversion: null
-  status: legacy
-  summary: Implementation of Java Servlet and JavaServer Pages technologies
-  maintainers:
-    - ryoon@netbsd.org
-  categories:
-    - www
-  vulnerable: true
-- repo: pkgsrc_2026_2
-  srcname: www/apache-tomcat9
-  binname: apache-tomcat
-  visiblename: www/apache-tomcat9
-  version: 9.0.91
-  origversion: null
-  status: outdated
-  summary: Implementation of Java Servlet and JavaServer Pages technologies
-  maintainers:
-    - ryoon@netbsd.org
-  categories:
-    - www
-  vulnerable: true
-- repo: pkgsrc_2026_3
-  srcname: www/apache-tomcat10
-  binname: apache-tomcat
-  visiblename: www/apache-tomcat10
-  version: 10.1.26
-  origversion: null
-  status: outdated
-  summary: Implementation of Java Servlet and JavaServer Pages technologies
-  maintainers:
-    - ryoon@netbsd.org
-  categories:
-    - www
-  vulnerable: true
-- repo: pkgsrc_2026_3
-  srcname: www/apache-tomcat55
-  binname: apache-tomcat
-  visiblename: www/apache-tomcat55
-  version: 5.5.36
-  origversion: null
-  status: legacy
-  summary: The Apache Project's Java Servlet 2.4 and JSP 2.0 server
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - www
-  vulnerable: true
-- repo: pkgsrc_2026_3
-  srcname: www/apache-tomcat6
-  binname: apache-tomcat
-  visiblename: www/apache-tomcat6
-  version: 6.0.53
-  origversion: null
-  status: legacy
-  summary: Implementation of Java Servlet and JavaServer Pages technologies
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - www
-  vulnerable: true
-- repo: pkgsrc_2026_3
-  srcname: www/apache-tomcat7
-  binname: apache-tomcat
-  visiblename: www/apache-tomcat7
-  version: 7.0.109
-  origversion: null
-  status: legacy
-  summary: Implementation of Java Servlet and JavaServer Pages technologies
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - www
-  vulnerable: true
-- repo: pkgsrc_2026_3
-  srcname: www/apache-tomcat85
-  binname: apache-tomcat
-  visiblename: www/apache-tomcat85
-  version: 8.5.100
-  origversion: null
-  status: legacy
-  summary: Implementation of Java Servlet and JavaServer Pages technologies
-  maintainers:
-    - ryoon@netbsd.org
-  categories:
-    - www
-  vulnerable: true
-- repo: pkgsrc_2026_3
-  srcname: www/apache-tomcat9
-  binname: apache-tomcat
-  visiblename: www/apache-tomcat9
-  version: 9.0.91
-  origversion: null
-  status: outdated
-  summary: Implementation of Java Servlet and JavaServer Pages technologies
-  maintainers:
-    - ryoon@netbsd.org
-  categories:
-    - www
-  vulnerable: true
-- repo: pkgsrc_current
-  srcname: www/apache-tomcat10
-  binname: apache-tomcat
-  visiblename: www/apache-tomcat10
-  version: 10.1.26
-  origversion: null
-  status: outdated
-  summary: Implementation of Java Servlet and JavaServer Pages technologies
-  maintainers:
-    - ryoon@netbsd.org
-  categories:
-    - www
-  vulnerable: true
-- repo: pkgsrc_current
-  srcname: www/apache-tomcat55
-  binname: apache-tomcat
-  visiblename: www/apache-tomcat55
-  version: 5.5.36
-  origversion: null
-  status: legacy
-  summary: The Apache Project's Java Servlet 2.4 and JSP 2.0 server
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - www
-  vulnerable: true
-- repo: pkgsrc_current
-  srcname: www/apache-tomcat6
-  binname: apache-tomcat
-  visiblename: www/apache-tomcat6
-  version: 6.0.53
-  origversion: null
-  status: legacy
-  summary: Implementation of Java Servlet and JavaServer Pages technologies
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - www
-  vulnerable: true
-- repo: pkgsrc_current
-  srcname: www/apache-tomcat7
-  binname: apache-tomcat
-  visiblename: www/apache-tomcat7
-  version: 7.0.109
-  origversion: null
-  status: legacy
-  summary: Implementation of Java Servlet and JavaServer Pages technologies
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - www
-  vulnerable: true
-- repo: pkgsrc_current
-  srcname: www/apache-tomcat8
-  binname: apache-tomcat
-  visiblename: www/apache-tomcat8
-  version: 8.0.53
-  origversion: 8.0.53nb1
-  status: legacy
-  summary: Implementation of Java Servlet and JavaServer Pages technologies
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - www
-  vulnerable: true
-- repo: pkgsrc_current
-  srcname: www/apache-tomcat85
-  binname: apache-tomcat
-  visiblename: www/apache-tomcat85
-  version: 8.5.100
-  origversion: null
-  status: legacy
-  summary: Implementation of Java Servlet and JavaServer Pages technologies
-  maintainers:
-    - ryoon@netbsd.org
-  categories:
-    - www
-  vulnerable: true
-- repo: pkgsrc_current
-  srcname: www/apache-tomcat9
-  binname: apache-tomcat
-  visiblename: www/apache-tomcat9
-  version: 9.0.91
-  origversion: null
-  status: outdated
-  summary: Implementation of Java Servlet and JavaServer Pages technologies
-  maintainers:
-    - ryoon@netbsd.org
-  categories:
-    - www
-  vulnerable: true
-- repo: pureos_amber
-  subrepo: amber/main
-  srcname: tomcat8
-  binnames:
-    - libtomcat8-embed-java
-    - libtomcat8-java
-    - tomcat8
-    - tomcat8-admin
-    - tomcat8-common
-    - tomcat8-docs
-    - tomcat8-examples
-    - tomcat8-user
-  visiblename: tomcat8
-  version: 8.5.38
-  origversion: 8.5.38-2
-  status: outdated
-  maintainers:
-    - pkg-java-maintainers@lists.alioth.debian.org
-    - ebourg@apache.org
-    - jakub.adam@ktknet.cz
-    - james.page@ubuntu.com
-    - tmancill@debian.org
-  categories:
-    - java
-  vulnerable: true
-- repo: pureos_amber
-  subrepo: amber/main
-  srcname: tomcat9
-  binnames:
-    - libtomcat9-embed-java
-    - libtomcat9-java
-    - tomcat9
-    - tomcat9-admin
     - tomcat9-common
-    - tomcat9-docs
-    - tomcat9-examples
+    - tomcat9
     - tomcat9-user
+    - libtomcat9-java
+    - libtomcat9-embed-java
+    - tomcat9-admin
+    - tomcat9-examples
+    - tomcat9-docs
   visiblename: tomcat9
-  version: 9.0.31
-  origversion: 9.0.31-1~deb10u6
+  version: 9.0.118
+  origversion: 9.0.118-0+deb11u1
   status: outdated
   maintainers:
     - pkg-java-maintainers@lists.alioth.debian.org
     - ebourg@apache.org
     - tmancill@debian.org
   categories:
-    - java
+    - misc
+  vulnerable: true
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: tomcat11
+  binnames:
+    - tomcat11-common
+    - tomcat11
+    - tomcat11-user
+    - libtomcat11-java
+    - libtomcat11-embed-java
+    - tomcat11-admin
+    - tomcat11-examples
+    - tomcat11-docs
+  visiblename: tomcat11
+  version: 11.0.22
+  origversion: 11.0.22-1~deb13u1
+  status: outdated
+  maintainers:
+    - pkg-java-maintainers@lists.alioth.debian.org
+    - apo@debian.org
+    - ebourg@apache.org
+    - tmancill@debian.org
+  categories:
+    - misc
+  vulnerable: true
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: tomcat9
+  binnames:
+    - libtomcat9-java
+  visiblename: tomcat9
+  version: 9.0.95
+  origversion: 9.0.95-1
+  status: outdated
+  maintainers:
+    - pkg-java-maintainers@lists.alioth.debian.org
+    - ebourg@apache.org
+    - tmancill@debian.org
+  categories:
+    - misc
+  vulnerable: true
+- repo: parrot
+  subrepo: parrot/main
+  srcname: tomcat11
+  binnames:
+    - tomcat11-common
+    - tomcat11
+    - tomcat11-user
+    - libtomcat11-java
+    - libtomcat11-embed-java
+    - tomcat11-admin
+    - tomcat11-examples
+    - tomcat11-docs
+  visiblename: tomcat11
+  version: 11.0.22
+  origversion: 11.0.22-1~deb13u1
+  status: outdated
+  maintainers:
+    - pkg-java-maintainers@lists.alioth.debian.org
+    - apo@debian.org
+    - ebourg@apache.org
+    - tmancill@debian.org
+  categories:
+    - misc
+  vulnerable: true
+- repo: parrot
+  subrepo: parrot/main
+  srcname: tomcat9
+  binnames:
+    - libtomcat9-java
+  visiblename: tomcat9
+  version: 9.0.95
+  origversion: 9.0.95-1
+  status: outdated
+  maintainers:
+    - pkg-java-maintainers@lists.alioth.debian.org
+    - ebourg@apache.org
+    - tmancill@debian.org
+  categories:
+    - misc
+  vulnerable: true
+- repo: pkgsrc_2026_2
+  srcname: www/apache-tomcat10
+  binname: apache-tomcat
+  visiblename: www/apache-tomcat10
+  version: 10.1.26
+  origversion: null
+  status: outdated
+  summary: Implementation of Java Servlet and JavaServer Pages technologies
+  maintainers:
+    - ryoon@netbsd.org
+  categories:
+    - www
+  vulnerable: true
+- repo: pkgsrc_2026_2
+  srcname: www/apache-tomcat55
+  binname: apache-tomcat
+  visiblename: www/apache-tomcat55
+  version: 5.5.36
+  origversion: null
+  status: legacy
+  summary: The Apache Project's Java Servlet 2.4 and JSP 2.0 server
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - www
+  vulnerable: true
+- repo: pkgsrc_2026_2
+  srcname: www/apache-tomcat6
+  binname: apache-tomcat
+  visiblename: www/apache-tomcat6
+  version: 6.0.53
+  origversion: null
+  status: legacy
+  summary: Implementation of Java Servlet and JavaServer Pages technologies
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - www
+  vulnerable: true
+- repo: pkgsrc_2026_2
+  srcname: www/apache-tomcat7
+  binname: apache-tomcat
+  visiblename: www/apache-tomcat7
+  version: 7.0.109
+  origversion: null
+  status: legacy
+  summary: Implementation of Java Servlet and JavaServer Pages technologies
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - www
+  vulnerable: true
+- repo: pkgsrc_2026_2
+  srcname: www/apache-tomcat8
+  binname: apache-tomcat
+  visiblename: www/apache-tomcat8
+  version: 8.0.53
+  origversion: 8.0.53nb1
+  status: legacy
+  summary: Implementation of Java Servlet and JavaServer Pages technologies
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - www
+  vulnerable: true
+- repo: pkgsrc_2026_2
+  srcname: www/apache-tomcat85
+  binname: apache-tomcat
+  visiblename: www/apache-tomcat85
+  version: 8.5.100
+  origversion: null
+  status: legacy
+  summary: Implementation of Java Servlet and JavaServer Pages technologies
+  maintainers:
+    - ryoon@netbsd.org
+  categories:
+    - www
+  vulnerable: true
+- repo: pkgsrc_2026_2
+  srcname: www/apache-tomcat9
+  binname: apache-tomcat
+  visiblename: www/apache-tomcat9
+  version: 9.0.91
+  origversion: null
+  status: outdated
+  summary: Implementation of Java Servlet and JavaServer Pages technologies
+  maintainers:
+    - ryoon@netbsd.org
+  categories:
+    - www
+  vulnerable: true
+- repo: pkgsrc_2026_3
+  srcname: www/apache-tomcat10
+  binname: apache-tomcat
+  visiblename: www/apache-tomcat10
+  version: 10.1.26
+  origversion: null
+  status: outdated
+  summary: Implementation of Java Servlet and JavaServer Pages technologies
+  maintainers:
+    - ryoon@netbsd.org
+  categories:
+    - www
+  vulnerable: true
+- repo: pkgsrc_2026_3
+  srcname: www/apache-tomcat55
+  binname: apache-tomcat
+  visiblename: www/apache-tomcat55
+  version: 5.5.36
+  origversion: null
+  status: legacy
+  summary: The Apache Project's Java Servlet 2.4 and JSP 2.0 server
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - www
+  vulnerable: true
+- repo: pkgsrc_2026_3
+  srcname: www/apache-tomcat6
+  binname: apache-tomcat
+  visiblename: www/apache-tomcat6
+  version: 6.0.53
+  origversion: null
+  status: legacy
+  summary: Implementation of Java Servlet and JavaServer Pages technologies
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - www
+  vulnerable: true
+- repo: pkgsrc_2026_3
+  srcname: www/apache-tomcat7
+  binname: apache-tomcat
+  visiblename: www/apache-tomcat7
+  version: 7.0.109
+  origversion: null
+  status: legacy
+  summary: Implementation of Java Servlet and JavaServer Pages technologies
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - www
+  vulnerable: true
+- repo: pkgsrc_2026_3
+  srcname: www/apache-tomcat8
+  binname: apache-tomcat
+  visiblename: www/apache-tomcat8
+  version: 8.0.53
+  origversion: 8.0.53nb1
+  status: legacy
+  summary: Implementation of Java Servlet and JavaServer Pages technologies
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - www
+  vulnerable: true
+- repo: pkgsrc_2026_3
+  srcname: www/apache-tomcat85
+  binname: apache-tomcat
+  visiblename: www/apache-tomcat85
+  version: 8.5.100
+  origversion: null
+  status: legacy
+  summary: Implementation of Java Servlet and JavaServer Pages technologies
+  maintainers:
+    - ryoon@netbsd.org
+  categories:
+    - www
+  vulnerable: true
+- repo: pkgsrc_2026_3
+  srcname: www/apache-tomcat9
+  binname: apache-tomcat
+  visiblename: www/apache-tomcat9
+  version: 9.0.91
+  origversion: null
+  status: outdated
+  summary: Implementation of Java Servlet and JavaServer Pages technologies
+  maintainers:
+    - ryoon@netbsd.org
+  categories:
+    - www
+  vulnerable: true
+- repo: pkgsrc_current
+  srcname: www/apache-tomcat10
+  binname: apache-tomcat
+  visiblename: www/apache-tomcat10
+  version: 10.1.26
+  origversion: null
+  status: outdated
+  summary: Implementation of Java Servlet and JavaServer Pages technologies
+  maintainers:
+    - ryoon@netbsd.org
+  categories:
+    - www
+  vulnerable: true
+- repo: pkgsrc_current
+  srcname: www/apache-tomcat55
+  binname: apache-tomcat
+  visiblename: www/apache-tomcat55
+  version: 5.5.36
+  origversion: null
+  status: legacy
+  summary: The Apache Project's Java Servlet 2.4 and JSP 2.0 server
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - www
+  vulnerable: true
+- repo: pkgsrc_current
+  srcname: www/apache-tomcat6
+  binname: apache-tomcat
+  visiblename: www/apache-tomcat6
+  version: 6.0.53
+  origversion: null
+  status: legacy
+  summary: Implementation of Java Servlet and JavaServer Pages technologies
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - www
+  vulnerable: true
+- repo: pkgsrc_current
+  srcname: www/apache-tomcat7
+  binname: apache-tomcat
+  visiblename: www/apache-tomcat7
+  version: 7.0.109
+  origversion: null
+  status: legacy
+  summary: Implementation of Java Servlet and JavaServer Pages technologies
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - www
+  vulnerable: true
+- repo: pkgsrc_current
+  srcname: www/apache-tomcat8
+  binname: apache-tomcat
+  visiblename: www/apache-tomcat8
+  version: 8.0.53
+  origversion: 8.0.53nb1
+  status: legacy
+  summary: Implementation of Java Servlet and JavaServer Pages technologies
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - www
+  vulnerable: true
+- repo: pkgsrc_current
+  srcname: www/apache-tomcat85
+  binname: apache-tomcat
+  visiblename: www/apache-tomcat85
+  version: 8.5.100
+  origversion: null
+  status: legacy
+  summary: Implementation of Java Servlet and JavaServer Pages technologies
+  maintainers:
+    - ryoon@netbsd.org
+  categories:
+    - www
+  vulnerable: true
+- repo: pkgsrc_current
+  srcname: www/apache-tomcat9
+  binname: apache-tomcat
+  visiblename: www/apache-tomcat9
+  version: 9.0.91
+  origversion: null
+  status: outdated
+  summary: Implementation of Java Servlet and JavaServer Pages technologies
+  maintainers:
+    - ryoon@netbsd.org
+  categories:
+    - www
   vulnerable: true
 - repo: pureos_byzantium
   subrepo: byzantium/main
@@ -7677,22 +7702,6 @@
   maintainers:
     - pkg-java-maintainers@lists.alioth.debian.org
     - apo@debian.org
-    - ebourg@apache.org
-    - tmancill@debian.org
-  categories:
-    - java
-  vulnerable: true
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: tomcat9
-  binnames:
-    - libtomcat9-java
-  visiblename: tomcat9
-  version: 9.0.95
-  origversion: 9.0.95-1
-  status: outdated
-  maintainers:
-    - pkg-java-maintainers@lists.alioth.debian.org
     - ebourg@apache.org
     - tmancill@debian.org
   categories:
@@ -7831,30 +7840,6 @@
   status: outdated
   maintainers:
     - pkg-java-maintainers@lists.alioth.debian.org
-    - ebourg@apache.org
-    - tmancill@debian.org
-  categories:
-    - misc
-  vulnerable: true
-- repo: raspbian_testing
-  subrepo: main
-  srcname: tomcat11
-  binnames:
-    - tomcat11-common
-    - tomcat11
-    - tomcat11-user
-    - libtomcat11-java
-    - libtomcat11-embed-java
-    - tomcat11-admin
-    - tomcat11-examples
-    - tomcat11-docs
-  visiblename: tomcat11
-  version: 11.0.24
-  origversion: 11.0.24-1
-  status: outdated
-  maintainers:
-    - pkg-java-maintainers@lists.alioth.debian.org
-    - apo@debian.org
     - ebourg@apache.org
     - tmancill@debian.org
   categories:
@@ -8115,60 +8100,16 @@
   licenses:
     - Apache-2.0
   vulnerable: true
-- repo: ubuntu_14_04
-  subrepo: trusty/main
-  srcname: tomcat7
-  binnames:
-    - tomcat7-common
-    - tomcat7
-    - tomcat7-user
-    - libtomcat7-java
-    - libservlet3.0-java
-    - libservlet3.0-java-doc
-    - tomcat7-admin
-    - tomcat7-examples
-    - tomcat7-docs
-  visiblename: tomcat7
-  version: 7.0.52
-  origversion: 7.0.52-1
+- repo: spack
+  srcname: tomcat
+  visiblename: tomcat
+  version: 11.0.0
+  origversion: null
   status: outdated
   maintainers:
-    - pkg-java-maintainers@lists.alioth.debian.org
-    - jakub.adam@ktknet.cz
-    - james.page@ubuntu.com
-    - miguel@miguel.cc
-    - tmancill@debian.org
-  categories:
-    - java
-  vulnerable: true
-- repo: ubuntu_14_04
-  subrepo: trusty/universe
-  srcname: tomcat6
-  binnames:
-    - tomcat6-common
-    - tomcat6
-    - tomcat6-user
-    - libtomcat6-java
-    - libservlet2.4-java
-    - libservlet2.5-java
-    - libservlet2.5-java-doc
-    - tomcat6-admin
-    - tomcat6-examples
-    - tomcat6-docs
-    - tomcat6-extras
-  visiblename: tomcat6
-  version: 6.0.39
-  origversion: 6.0.39-1
-  status: outdated
-  maintainers:
-    - pkg-java-maintainers@lists.alioth.debian.org
-    - drazzib@debian.org
-    - ludovic.claude@laposte.net
-    - miguel@miguel.cc
-    - tmancill@debian.org
-    - twerner@debian.org
-  categories:
-    - universe/web
+    - fallback-mnt-spack@repology
+  licenses:
+    - Apache-2.0
   vulnerable: true
 - repo: ubuntu_14_04
   subrepo: trusty-updates/main
@@ -8224,6 +8165,75 @@
     - twerner@debian.org
   categories:
     - universe/web
+  vulnerable: true
+- repo: ubuntu_14_04
+  subrepo: trusty/universe
+  srcname: tomcat6
+  binnames:
+    - tomcat6-common
+    - tomcat6
+    - tomcat6-user
+    - libtomcat6-java
+    - libservlet2.4-java
+    - libservlet2.5-java
+    - libservlet2.5-java-doc
+    - tomcat6-admin
+    - tomcat6-examples
+    - tomcat6-docs
+    - tomcat6-extras
+  visiblename: tomcat6
+  version: 6.0.39
+  origversion: 6.0.39-1
+  status: outdated
+  maintainers:
+    - pkg-java-maintainers@lists.alioth.debian.org
+    - drazzib@debian.org
+    - ludovic.claude@laposte.net
+    - miguel@miguel.cc
+    - tmancill@debian.org
+    - twerner@debian.org
+  categories:
+    - universe/web
+  vulnerable: true
+- repo: ubuntu_14_04
+  subrepo: trusty/main
+  srcname: tomcat7
+  binnames:
+    - tomcat7-common
+    - tomcat7
+    - tomcat7-user
+    - libtomcat7-java
+    - libservlet3.0-java
+    - libservlet3.0-java-doc
+    - tomcat7-admin
+    - tomcat7-examples
+    - tomcat7-docs
+  visiblename: tomcat7
+  version: 7.0.52
+  origversion: 7.0.52-1
+  status: outdated
+  maintainers:
+    - pkg-java-maintainers@lists.alioth.debian.org
+    - jakub.adam@ktknet.cz
+    - james.page@ubuntu.com
+    - miguel@miguel.cc
+    - tmancill@debian.org
+  categories:
+    - java
+  vulnerable: true
+- repo: void_x86_64
+  subrepo: x86_64
+  srcname: apache-tomcat
+  binname: apache-tomcat-host-manager
+  visiblename: apache-tomcat-host-manager
+  version: 9.0.106
+  origversion: 9.0.106_1
+  status: outdated
+  summary: Open source implementation of the Java Servlet - Host Manager
+  maintainers:
+    - maldridge@voidlinux.org
+  licenses:
+    - Apache-2.0
   vulnerable: true
 - repo: ubuntu_16_04
   subrepo: xenial/main
@@ -8376,53 +8386,6 @@
     - universe/java
   vulnerable: true
 - repo: ubuntu_18_04
-  subrepo: bionic/universe
-  srcname: tomcat7
-  binnames:
-    - libservlet3.0-java
-    - libservlet3.0-java-doc
-  visiblename: tomcat7
-  version: 7.0.78
-  origversion: 7.0.78-1
-  status: outdated
-  maintainers:
-    - pkg-java-maintainers@lists.alioth.debian.org
-    - ebourg@apache.org
-    - jakub.adam@ktknet.cz
-    - james.page@ubuntu.com
-    - nomadium@debian.org
-    - tmancill@debian.org
-  categories:
-    - universe/java
-  vulnerable: true
-- repo: ubuntu_18_04
-  subrepo: bionic/universe
-  srcname: tomcat8
-  binnames:
-    - tomcat8-common
-    - tomcat8
-    - tomcat8-user
-    - libtomcat8-java
-    - libtomcat8-embed-java
-    - libservlet3.1-java
-    - libservlet3.1-java-doc
-    - tomcat8-admin
-    - tomcat8-examples
-    - tomcat8-docs
-  visiblename: tomcat8
-  version: 8.5.30
-  origversion: 8.5.30-1ubuntu1
-  status: legacy
-  maintainers:
-    - pkg-java-maintainers@lists.alioth.debian.org
-    - ebourg@apache.org
-    - jakub.adam@ktknet.cz
-    - james.page@ubuntu.com
-    - tmancill@debian.org
-  categories:
-    - universe/misc
-  vulnerable: true
-- repo: ubuntu_18_04
   subrepo: bionic-updates/universe
   srcname: tomcat8
   binnames:
@@ -8470,25 +8433,63 @@
   categories:
     - universe/java
   vulnerable: true
-- repo: ubuntu_20_04
-  subrepo: focal/universe
-  srcname: tomcat9
+- repo: ubuntu_18_04
+  subrepo: bionic/universe
+  srcname: tomcat7
   binnames:
-    - tomcat9-common
-    - tomcat9
-    - tomcat9-user
-    - libtomcat9-java
-    - libtomcat9-embed-java
-    - tomcat9-admin
-    - tomcat9-examples
-    - tomcat9-docs
-  visiblename: tomcat9
-  version: 9.0.31
-  origversion: 9.0.31-1
+    - libservlet3.0-java
+    - libservlet3.0-java-doc
+  visiblename: tomcat7
+  version: 7.0.78
+  origversion: 7.0.78-1
   status: outdated
   maintainers:
     - pkg-java-maintainers@lists.alioth.debian.org
     - ebourg@apache.org
+    - jakub.adam@ktknet.cz
+    - james.page@ubuntu.com
+    - nomadium@debian.org
+    - tmancill@debian.org
+  categories:
+    - universe/java
+  vulnerable: true
+- repo: void_x86_64
+  subrepo: x86_64
+  srcname: apache-tomcat
+  binname: apache-tomcat
+  visiblename: apache-tomcat
+  version: 9.0.106
+  origversion: 9.0.106_1
+  status: outdated
+  summary: Open source implementation of the Java Servlet
+  maintainers:
+    - maldridge@voidlinux.org
+  licenses:
+    - Apache-2.0
+  vulnerable: true
+- repo: ubuntu_18_04
+  subrepo: bionic/universe
+  srcname: tomcat8
+  binnames:
+    - tomcat8-common
+    - tomcat8
+    - tomcat8-user
+    - libtomcat8-java
+    - libtomcat8-embed-java
+    - libservlet3.1-java
+    - libservlet3.1-java-doc
+    - tomcat8-admin
+    - tomcat8-examples
+    - tomcat8-docs
+  visiblename: tomcat8
+  version: 8.5.30
+  origversion: 8.5.30-1ubuntu1
+  status: legacy
+  maintainers:
+    - pkg-java-maintainers@lists.alioth.debian.org
+    - ebourg@apache.org
+    - jakub.adam@ktknet.cz
+    - james.page@ubuntu.com
     - tmancill@debian.org
   categories:
     - universe/misc
@@ -8516,6 +8517,29 @@
   categories:
     - universe/misc
   vulnerable: true
+- repo: ubuntu_20_04
+  subrepo: focal/universe
+  srcname: tomcat9
+  binnames:
+    - tomcat9-common
+    - tomcat9
+    - tomcat9-user
+    - libtomcat9-java
+    - libtomcat9-embed-java
+    - tomcat9-admin
+    - tomcat9-examples
+    - tomcat9-docs
+  visiblename: tomcat9
+  version: 9.0.31
+  origversion: 9.0.31-1
+  status: outdated
+  maintainers:
+    - pkg-java-maintainers@lists.alioth.debian.org
+    - ebourg@apache.org
+    - tmancill@debian.org
+  categories:
+    - universe/misc
+  vulnerable: true
 - repo: ubuntu_22_04
   subrepo: jammy/universe
   srcname: tomcat9
@@ -8538,6 +8562,20 @@
     - tmancill@debian.org
   categories:
     - universe/misc
+  vulnerable: true
+- repo: void_x86_64
+  subrepo: x86_64
+  srcname: apache-tomcat
+  binname: apache-tomcat-manager
+  visiblename: apache-tomcat-manager
+  version: 9.0.106
+  origversion: 9.0.106_1
+  status: outdated
+  summary: Open source implementation of the Java Servlet - Manager
+  maintainers:
+    - maldridge@voidlinux.org
+  licenses:
+    - Apache-2.0
   vulnerable: true
 - repo: ubuntu_22_04
   subrepo: jammy-updates/universe
@@ -8803,6 +8841,22 @@
     - universe/misc
   vulnerable: true
 - repo: ubuntu_26_04
+  subrepo: resolute-updates/universe
+  srcname: tomcat9
+  binnames:
+    - libtomcat9-java
+  visiblename: tomcat9
+  version: 9.0.118
+  origversion: 9.0.118-1~26.04.1
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+    - ebourg@apache.org
+    - tmancill@debian.org
+  categories:
+    - universe/misc
+  vulnerable: true
+- repo: ubuntu_26_04
   subrepo: resolute/universe
   srcname: tomcat10
   binnames:
@@ -8861,22 +8915,6 @@
   status: legacy
   maintainers:
     - pkg-java-maintainers@lists.alioth.debian.org
-    - ebourg@apache.org
-    - tmancill@debian.org
-  categories:
-    - universe/misc
-  vulnerable: true
-- repo: ubuntu_26_04
-  subrepo: resolute-updates/universe
-  srcname: tomcat9
-  binnames:
-    - libtomcat9-java
-  visiblename: tomcat9
-  version: 9.0.118
-  origversion: 9.0.118-1~26.04.1
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
     - ebourg@apache.org
     - tmancill@debian.org
   categories:
@@ -8949,20 +8987,6 @@
 - repo: void_x86_64
   subrepo: x86_64
   srcname: apache-tomcat
-  binname: apache-tomcat
-  visiblename: apache-tomcat
-  version: 9.0.106
-  origversion: 9.0.106_1
-  status: outdated
-  summary: Open source implementation of the Java Servlet
-  maintainers:
-    - maldridge@voidlinux.org
-  licenses:
-    - Apache-2.0
-  vulnerable: true
-- repo: void_x86_64
-  subrepo: x86_64
-  srcname: apache-tomcat
   binname: apache-tomcat-doc
   visiblename: apache-tomcat-doc
   version: 9.0.106
@@ -8983,34 +9007,6 @@
   origversion: 9.0.106_1
   status: outdated
   summary: Open source implementation of the Java Servlet - Examples
-  maintainers:
-    - maldridge@voidlinux.org
-  licenses:
-    - Apache-2.0
-  vulnerable: true
-- repo: void_x86_64
-  subrepo: x86_64
-  srcname: apache-tomcat
-  binname: apache-tomcat-host-manager
-  visiblename: apache-tomcat-host-manager
-  version: 9.0.106
-  origversion: 9.0.106_1
-  status: outdated
-  summary: Open source implementation of the Java Servlet - Host Manager
-  maintainers:
-    - maldridge@voidlinux.org
-  licenses:
-    - Apache-2.0
-  vulnerable: true
-- repo: void_x86_64
-  subrepo: x86_64
-  srcname: apache-tomcat
-  binname: apache-tomcat-manager
-  visiblename: apache-tomcat-manager
-  version: 9.0.106
-  origversion: 9.0.106_1
-  status: outdated
-  summary: Open source implementation of the Java Servlet - Manager
   maintainers:
     - maldridge@voidlinux.org
   licenses:
