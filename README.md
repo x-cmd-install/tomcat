@@ -42,41 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 8,290 · **Forks**: 5,624 · **Open issues**: 0 · **Contributors**: 173
+- **Stars**: 8,291 · **Forks**: 5,627 · **Open issues**: 0 · **Contributors**: 174
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 434 · **Open PRs**: 74 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 30706
+- **Releases**: 0 · **Merged PRs**: 435 · **Open PRs**: 74 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 30707
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 65 | 49 | 0 | 0 | 456 |
-| last60d | 2026-10-06 | 0 | 104 | 52 | 0 | 0 | 1403 |
-| 90d | 2026-09-06 | 0 | 110 | 52 | 0 | 0 | 1663 |
-| last180d | 2026-06-08 | 0 | 132 | 56 | 0 | 0 | 2093 |
-| 360d | 2025-12-10 | 0 | 181 | 65 | 0 | 0 | 2745 |
-| last720d | 2024-12-15 | 0 | 232 | 67 | 0 | 0 | 3777 |
-
-## Distribution status
-
-Reported by **606** distros on [repology.org](https://repology.org/project/tomcat). **1** are ✅ on the latest upstream release, **239** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `11.0.29` | ⚠️ outdated |
-| Debian 14 | `10.1.62` | 🪦 legacy |
-| Debian 13 | `10.1.60` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `10.1.61~us1` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `10.1.61~us1` | ⚠️ outdated |
-| Arch | `9.0.123` | ⚠️ outdated |
-| Homebrew | `11.0.29` | ⚠️ outdated |
-| Fedora rawhide | `10.1.62` | ⚠️ outdated |
-| Nix unstable | `11.0.29` | ⚠️ outdated |
-| Void | `9.0.106` | ⚠️ outdated |
-| Alpine edge | `9.0.123` | ⚠️ outdated |
-| openSUSE Tumbleweed | `9.0.123` | ⚠️ outdated |
+| 30d | 2026-11-06 | 0 | 61 | 49 | 0 | 0 | 278 |
+| last60d | 2026-10-07 | 0 | 105 | 52 | 0 | 0 | 1199 |
+| 90d | 2026-09-07 | 0 | 111 | 52 | 0 | 0 | 1645 |
+| last180d | 2026-06-09 | 0 | 131 | 56 | 0 | 0 | 2042 |
+| 360d | 2025-12-11 | 0 | 182 | 65 | 0 | 0 | 2731 |
+| last720d | 2024-12-16 | 0 | 233 | 67 | 0 | 0 | 3773 |
 
 ## Improve this data
 
@@ -87,4 +68,4 @@ Install metadata for tomcat lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:12:23Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:52:46Z._
