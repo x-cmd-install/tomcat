@@ -14,12 +14,12 @@ x install tomcat
 
 ## Code insight
 
-Total: **563,790** lines of code across **3650** files in the top 5 languages.
+Total: **566,919** lines of code across **3665** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Java | 489,383 | 253,618 | 115,859 | 3286 |
-| Xml | 55,966 | 5,933 | 5,658 | 236 |
+| Java | 492,201 | 254,412 | 116,510 | 3301 |
+| Xml | 56,277 | 5,928 | 5,658 | 236 |
 | JavaScript | 5,142 | 1,048 | 498 | 18 |
 | Svg | 3,888 | 132 | 84 | 8 |
 | Html | 3,697 | 1,607 | 433 | 102 |
@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 8,293 · **Forks**: 5,728 · **Open issues**: 0 · **Contributors**: 175
+- **Stars**: 8,295 · **Forks**: 5,741 · **Open issues**: 0 · **Contributors**: 175
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 455 · **Open PRs**: 66 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 30962
+- **Releases**: 0 · **Merged PRs**: 464 · **Open PRs**: 60 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 31002
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 75 | 40 | 0 | 0 | 574 |
-| last60d | 2026-10-12 | 0 | 123 | 43 | 0 | 0 | 1495 |
-| 90d | 2026-09-12 | 0 | 130 | 43 | 0 | 0 | 1941 |
-| last180d | 2026-06-14 | 0 | 151 | 48 | 0 | 0 | 2338 |
-| 360d | 2025-12-16 | 0 | 201 | 57 | 0 | 0 | 3027 |
-| last720d | 2024-12-21 | 0 | 253 | 59 | 0 | 0 | 4019 |
+| 30d | 2026-11-12 | 0 | 81 | 32 | 0 | 0 | 621 |
+| last60d | 2026-10-13 | 0 | 132 | 37 | 0 | 0 | 1542 |
+| 90d | 2026-09-13 | 0 | 139 | 37 | 0 | 0 | 1988 |
+| last180d | 2026-06-15 | 0 | 159 | 42 | 0 | 0 | 2385 |
+| 360d | 2025-12-17 | 0 | 210 | 51 | 0 | 0 | 3074 |
+| last720d | 2024-12-22 | 0 | 262 | 53 | 0 | 0 | 4059 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for tomcat lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:54:00Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:12:18Z._
